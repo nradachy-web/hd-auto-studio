@@ -522,7 +522,7 @@ export default function QuoteForm() {
         </p>
       )}
 
-      <div className="mt-8 flex items-center justify-between gap-4">
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
         {step > 0 ? (
           <button type="button" onClick={back} className="btn btn-outline btn-sm">
             Back
@@ -530,9 +530,10 @@ export default function QuoteForm() {
         ) : (
           <a
             href={`tel:${BRAND.phoneTel}`}
-            className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-red"
+            className="inline-flex min-w-0 items-center gap-2 text-sm text-muted transition-colors hover:text-red"
           >
-            <Phone className="h-4 w-4" /> Rather call? {BRAND.phoneDisplay}
+            <Phone className="h-4 w-4" /> Rather call?{" "}
+            <span className="whitespace-nowrap">{BRAND.phoneDisplay}</span>
           </a>
         )}
 

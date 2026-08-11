@@ -120,6 +120,9 @@ export default function Home() {
                 <span className="mt-1 block text-[0.8125rem] text-muted">{c.county}</span>
               </Link>
             ))}
+            {/* seven towns in a four-up grid leaves one orphan cell, which
+                would otherwise expose the container's hairline colour */}
+            <div className="hidden bg-paper-2 sm:block" aria-hidden />
           </div>
         </div>
       </section>

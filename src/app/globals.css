@@ -208,7 +208,7 @@ img {
 .display-lg {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(2.125rem, 5.2vw, 3.75rem);
+  font-size: clamp(1.875rem, 5.2vw, 3.75rem);
   line-height: 0.98;
   letter-spacing: -0.03em;
   text-transform: uppercase;
@@ -595,6 +595,51 @@ select.field:disabled {
 }
 .fade-up {
   animation: fade-up 0.7s var(--ease-out) both;
+}
+
+/* ---------- scroll reveals ----------
+   These states are applied by JS after mount (see components/ui/Reveal.tsx),
+   never server rendered, so content is visible even if scripting fails. */
+[data-reveal="pending"] {
+  opacity: 0;
+  transform: translateY(18px);
+}
+[data-reveal="in"] {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.6s var(--ease-out) var(--reveal-delay, 0s),
+    transform 0.6s var(--ease-out) var(--reveal-delay, 0s);
+}
+
+.reveal-group[data-reveal="pending"] > * {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.reveal-group[data-reveal="in"] > * {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.6s var(--ease-out),
+    transform 0.6s var(--ease-out);
+}
+.reveal-group[data-reveal="in"] > *:nth-child(2) {
+  transition-delay: 0.07s;
+}
+.reveal-group[data-reveal="in"] > *:nth-child(3) {
+  transition-delay: 0.14s;
+}
+.reveal-group[data-reveal="in"] > *:nth-child(4) {
+  transition-delay: 0.21s;
+}
+.reveal-group[data-reveal="in"] > *:nth-child(5) {
+  transition-delay: 0.28s;
+}
+.reveal-group[data-reveal="in"] > *:nth-child(6) {
+  transition-delay: 0.35s;
+}
+.reveal-group[data-reveal="in"] > *:nth-child(n + 7) {
+  transition-delay: 0.42s;
 }
 
 /* hide scrollbar on horizontal rails */

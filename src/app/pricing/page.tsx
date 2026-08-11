@@ -67,21 +67,20 @@ export default function PricingPage() {
           title="Window tint pricing"
           intro="Full-vehicle pricing covers all side and back windows in the film you choose. Front two windows and the full windshield are priced separately."
         />
-        <div className="mt-10 grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-7">
-            <TintPriceTable showNotes={false} />
-            <ul className="mt-6 space-y-2">
-              {TINT_NOTES.map((n) => (
-                <li key={n} className="flex gap-3 text-[0.875rem] leading-relaxed text-muted">
-                  <span className="mt-2 h-px w-3 shrink-0 bg-red" aria-hidden />
-                  {n}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="lg:col-span-5">
-            <PriceEngine compact heading="Price my exact vehicle" />
-          </div>
+        <div className="mt-10">
+          <TintPriceTable showNotes={false} />
+          <ul className="mt-6 space-y-2">
+            {TINT_NOTES.map((n) => (
+              <li key={n} className="flex gap-3 text-[0.875rem] leading-relaxed text-muted">
+                <span className="mt-2 h-px w-3 shrink-0 bg-red" aria-hidden />
+                {n}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="mt-12 lg:max-w-2xl">
+          <PriceEngine heading="Price my exact vehicle" />
         </div>
       </Section>
 

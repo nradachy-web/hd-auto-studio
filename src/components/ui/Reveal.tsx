@@ -1,88 +1,111 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
-
-const ease = [0.16, 1, 0.3, 1] as const;
+import { useEffect, useLayoutEffect, useRef } from "react";
 
 /**
- * Scroll-in reveal. Deliberately restrained, the photography carries the
- * drama, the layout shouldn't fight it. Transform + opacity only, so it
- * never causes layout shift, and it steps aside for reduced-motion users.
+ * Scroll-in reveals.
+ *
+ * The important property here is that the hidden state is NEVER server
+ * rendered. An earlier version used framer-motion's `initial` + `whileInView`
+ * with `once: true`, which shipped `opacity: 0` inline in the static HTML and
+ * left the content dependent on one IntersectionObserver callback firing. If
+ * JS failed, hydration stalled, or that single callback was missed, published
+ * pricing simply never appeared.
+ *
+ * Now the markup renders visible, and JS *adds* the pre-animation state in a
+ * layout effect (before paint, so there is no flash) then removes it when the
+ * element scrolls in. Worst case for any failure is that content is visible
+ * with no animation, which is the correct way round.
  */
+
+const useIsoLayoutEffect =
+  typeof window !== "undefined" ? useLayoutEffect : useEffect;
+
+function useReveal<T extends HTMLElement>(delay = 0) {
+  const ref = useRef<T>(null);
+
+  useIsoLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    // Respect reduced motion, and never hide content we cannot observe.
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      !("IntersectionObserver" in window)
+    ) {
+      return;
+    }
+
+    if (delay) el.style.setProperty("--reveal-delay", `${delay}s`);
+    el.dataset.reveal = "pending";
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            el.dataset.reveal = "in";
+            io.disconnect();
+          }
+        }
+      },
+      { rootMargin: "0px 0px -60px 0px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [delay]);
+
+  return ref;
+}
+
 export default function Reveal({
   children,
   delay = 0,
-  y = 18,
   className,
 }: {
   children: React.ReactNode;
   delay?: number;
+  /** kept for API compatibility; distance is set in CSS */
   y?: number;
   className?: string;
 }) {
-  const reduced = useReducedMotion();
-  if (reduced) return <div className={className}>{children}</div>;
+  const ref = useReveal<HTMLDivElement>(delay);
   return (
-    <motion.div
-      className={className}
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.6, delay, ease }}
-    >
+    <div ref={ref} className={className}>
       {children}
-    </motion.div>
+    </div>
   );
 }
 
 /**
- * Staggers direct Reveal-like children as a group: the container drives one
- * IntersectionObserver and the items cascade off it, so a row of cards reads
- * as one gesture instead of six separate ones.
+ * Staggers its children off a single observer, so a row of cards reads as one
+ * gesture. The per-child delay is pure CSS (nth-child), which keeps the DOM
+ * free of any index bookkeeping.
  */
 export function RevealGroup({
   children,
   className,
-  stagger = 0.08,
 }: {
   children: React.ReactNode;
   className?: string;
+  /** kept for API compatibility; cadence is set in CSS */
   stagger?: number;
 }) {
-  const reduced = useReducedMotion();
-  if (reduced) return <div className={className}>{children}</div>;
+  const ref = useReveal<HTMLDivElement>();
   return (
-    <motion.div
-      className={className}
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, margin: "-80px" }}
-      variants={{ hidden: {}, show: { transition: { staggerChildren: stagger } } }}
-    >
+    <div ref={ref} className={`reveal-group ${className ?? ""}`}>
       {children}
-    </motion.div>
+    </div>
   );
 }
 
-/** An item inside a RevealGroup. */
+/** A child of RevealGroup. Purely structural; the parent drives the motion. */
 export function RevealItem({
   children,
   className,
-  y = 20,
 }: {
   children: React.ReactNode;
   className?: string;
   y?: number;
 }) {
-  return (
-    <motion.div
-      className={className}
-      variants={{
-        hidden: { opacity: 0, y },
-        show: { opacity: 1, y: 0, transition: { duration: 0.6, ease } },
-      }}
-    >
-      {children}
-    </motion.div>
-  );
+  return <div className={className}>{children}</div>;
 }

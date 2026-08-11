@@ -52,12 +52,12 @@ export default function PageHero({
           )}
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <Link href={ctaHref} className="btn btn-primary btn-lg">
+            <Link href={ctaHref} className="btn btn-primary btn-lg shrink-0 whitespace-nowrap">
               {ctaLabel}
             </Link>
             <a
               href={`tel:${BRAND.phoneTel}`}
-              className="btn btn-outline-light btn-lg"
+              className="btn btn-outline-light btn-lg shrink-0 whitespace-nowrap"
             >
               <Phone className="h-4 w-4" aria-hidden />
               {BRAND.phoneDisplay}

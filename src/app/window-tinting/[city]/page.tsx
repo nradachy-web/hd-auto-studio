@@ -96,7 +96,7 @@ export default async function CityPage({
           ].map((s) => (
             <div key={s.l} className="bg-paper-2 px-5 py-7 text-center">
               <p className="price text-[2.25rem] leading-none">{s.n}</p>
-              <p className="mx-auto mt-2 max-w-[20ch] font-mono text-[0.625rem] uppercase leading-relaxed tracking-[0.14em] text-muted">
+              <p className="mt-2 font-mono text-[0.625rem] uppercase leading-relaxed tracking-[0.14em] text-muted">
                 {s.l}
               </p>
             </div>

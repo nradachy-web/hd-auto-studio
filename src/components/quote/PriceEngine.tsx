@@ -69,7 +69,7 @@ export default function PriceEngine({
       </div>
 
       <div className="mt-6">
-        <VehicleSelect value={vehicle} onChange={setVehicle} />
+        <VehicleSelect value={vehicle} onChange={setVehicle} stacked={compact} />
       </div>
 
       <AnimatePresence mode="wait">

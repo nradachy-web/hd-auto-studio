@@ -159,6 +159,7 @@ export default function ContactPage() {
               </span>
             </div>
           ))}
+          <div className="hidden bg-paper-2 sm:block" aria-hidden />
         </div>
       </Section>
     </>

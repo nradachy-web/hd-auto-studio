@@ -49,7 +49,11 @@ export default function CTABand({
               </p>
             </div>
             <p className="mt-5 font-mono text-[0.625rem] uppercase leading-relaxed tracking-[0.14em] text-dim">
-              {BRAND.street} · {BRAND.city}, {BRAND.state} {BRAND.zip}
+              {BRAND.street}
+              <br />
+              <span className="whitespace-nowrap">
+                {BRAND.city}, {BRAND.state} {BRAND.zip}
+              </span>
               <br />
               {BRAND.hoursShort}
             </p>

@@ -16,7 +16,7 @@ export interface Work {
 export const WORK: Work[] = [
   { photo: "ppf-corvette-c8-install", vehicle: "Chevrolet Corvette C8", service: "Paint protection film", film: "GeoShield Ceramic Shield", category: "ppf" },
   { photo: "tint-trans-am", vehicle: "Pontiac Trans Am", service: "Ceramic window tint", film: "LLumar CTX", category: "tint" },
-  { photo: "coating-bentayga-front", vehicle: "Bentley Bentayga", service: "Ceramic coating", film: "System X", category: "coating" },
+  { photo: "coating-bentayga-side", vehicle: "Bentley Bentayga", service: "Ceramic coating", film: "System X", category: "coating" },
   { photo: "tint-silverado-blue", vehicle: "Chevrolet Silverado", service: "Full vehicle tint", film: "LLumar ATC", category: "tint" },
   { photo: "ppf-corvette-c8-front", vehicle: "Chevrolet Corvette C8", service: "Full front PPF", film: "GeoShield Ceramic Shield", category: "ppf" },
   { photo: "tint-gto", vehicle: "Pontiac GTO", service: "Window tint", film: "LLumar", category: "tint" },

@@ -12,12 +12,15 @@ import Photo from "@/components/ui/Photo";
 import PriceEngine from "@/components/quote/PriceEngine";
 import { BRAND, RATING } from "@/lib/constants";
 
-const ease = [0.16, 1, 0.3, 1] as const;
-
+/**
+ * The hero copy enters on a CSS animation rather than a JS one. A CSS
+ * keyframe always completes on its own, so the headline can never be left
+ * stranded at opacity 0 the way a JS-driven entrance can if scripting fails.
+ * framer-motion is kept only for the photo parallax, which is decorative.
+ */
 const rise = (delay: number) => ({
-  initial: { opacity: 0, y: 22 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.7, delay, ease },
+  className: "fade-up",
+  style: { animationDelay: `${delay}s` } as React.CSSProperties,
 });
 
 /**
@@ -61,34 +64,34 @@ export default function HomeHero() {
       <motion.div style={{ opacity: fade }} className="container-wide relative py-11 md:py-24 lg:py-28">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-6 xl:col-span-6">
-            <motion.div {...rise(0.1)}>
+            <div {...rise(0.1)}>
               <span className="rule-label text-[0.625rem] tracking-[0.22em] sm:text-[0.6875rem] sm:tracking-[0.34em]" style={{ "--rule-color": "#ffffff" } as React.CSSProperties}>
                 <span>
                   {BRAND.city}, {BRAND.state} · Est. {BRAND.founded}
                 </span>
               </span>
-            </motion.div>
+            </div>
 
             <h1 className="display-xl mt-5 text-[clamp(2.15rem,5.6vw,4.25rem)] text-white">
-              <motion.span className="block" {...rise(0.22)}>
+              <span className="block fade-up" style={{ animationDelay: "0.22s" }}>
                 Tint, film, and coatings.
-              </motion.span>
-              <motion.span className="block text-red" {...rise(0.34)}>
+              </span>
+              <span className="block fade-up text-red" style={{ animationDelay: "0.34s" }}>
                 Priced on the page.
-              </motion.span>
+              </span>
             </h1>
 
-            <motion.p
-              {...rise(0.46)}
-              className="mt-5 max-w-xl leading-relaxed text-light-2 md:text-lg"
+            <p
+              className="fade-up mt-5 max-w-xl leading-relaxed text-light-2 md:text-lg"
+              style={{ animationDelay: "0.46s" }}
             >
               LLumar window film, GeoShield paint protection film, and System X
               ceramic coatings, installed in-house at our Whitmore Lake shop for
               drivers in Ann Arbor, Brighton, South Lyon, Pinckney, and Hamburg.
               Every number is on this site before you call.
-            </motion.p>
+            </p>
 
-            <motion.div {...rise(0.56)} className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <div className="fade-up mt-6 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "0.56s" }}>
               <a href="#price" className="btn btn-primary btn-lg">
                 Price my vehicle
               </a>
@@ -96,11 +99,11 @@ export default function HomeHero() {
                 <Phone className="h-4 w-4" aria-hidden />
                 {BRAND.phoneDisplay}
               </a>
-            </motion.div>
+            </div>
 
-            <motion.div
-              {...rise(0.68)}
-              className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-white/15 pt-5 font-mono text-[0.6875rem] uppercase tracking-[0.16em] text-white/70"
+            <div
+              className="fade-up mt-7 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-white/15 pt-5 font-mono text-[0.6875rem] uppercase tracking-[0.16em] text-white/70"
+              style={{ animationDelay: "0.68s" }}
             >
               <span className="flex items-center gap-2">
                 <span className="flex" aria-hidden>
@@ -112,16 +115,16 @@ export default function HomeHero() {
               </span>
               <span>Shop only, never mobile</span>
               <span>Owner-installed</span>
-            </motion.div>
+            </div>
           </div>
 
-          <motion.div
-            {...rise(0.4)}
+          <div
             id="price"
-            className="scroll-mt-24 lg:col-span-6 xl:col-start-8 xl:col-span-5"
+            style={{ animationDelay: "0.4s" }}
+            className="fade-up scroll-mt-24 lg:col-span-6 xl:col-start-8 xl:col-span-5"
           >
             <PriceEngine compact heading="What does tint cost for my car?" />
-          </motion.div>
+          </div>
         </div>
 
         {!reduce && (

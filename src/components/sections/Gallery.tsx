@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Photo from "@/components/ui/Photo";
 import RuleLabel from "@/components/ui/RuleLabel";
-import { PHOTOS } from "@/lib/photos";
 import { WORK, type Work } from "@/lib/work";
 import { cn } from "@/lib/utils";
 
@@ -18,16 +17,11 @@ const FILTERS = [
 ] as const;
 
 export function WorkCard({ item, priority }: { item: Work; priority?: boolean }) {
-  const meta = PHOTOS[item.photo];
-  const portrait = meta.h > meta.w;
+  // Every tile shares one frame so rows stay level and captions line up;
+  // the portrait sources centre-crop via object-cover in Photo.
   return (
     <figure className="group">
-      <div
-        className={cn(
-          "relative overflow-hidden bg-graphite",
-          portrait ? "aspect-[3/4]" : "aspect-[4/3]"
-        )}
-      >
+      <div className="relative aspect-[4/3] overflow-hidden bg-graphite">
         <Photo
           id={item.photo}
           priority={priority}

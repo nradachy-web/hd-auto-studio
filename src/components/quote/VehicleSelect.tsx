@@ -175,7 +175,7 @@ export default function VehicleSelect({ value, onChange, stacked }: Props) {
           onChange={(e) => setMake(e.target.value)}
         >
           <option value="">
-            {loading === "makes" ? "Loading…" : year ? "Select" : "Pick a year first"}
+            {loading === "makes" ? "Loading…" : year ? "Select" : "Pick a year"}
           </option>
           {makes.map((m) => (
             <option key={m} value={m}>
@@ -197,7 +197,7 @@ export default function VehicleSelect({ value, onChange, stacked }: Props) {
           onChange={(e) => setModel(e.target.value)}
         >
           <option value="">
-            {loading === "models" ? "Loading…" : make ? "Select" : "Pick a make first"}
+            {loading === "models" ? "Loading…" : make ? "Select" : "Pick a make"}
           </option>
           {models.map((g) => (
             <option key={g.label} value={g.label}>

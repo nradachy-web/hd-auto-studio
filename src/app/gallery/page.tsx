@@ -6,7 +6,7 @@ import CTABand from "@/components/sections/CTABand";
 import { SEO } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Photo Gallery — Real Cars From Our Whitmore Lake Bay",
+  title: "Photo Gallery, Real Cars From Our Whitmore Lake Bay",
   description: SEO.gallery.description,
   alternates: { canonical: "/gallery/" },
 };
@@ -25,7 +25,7 @@ export default function GalleryPage() {
             was done here
           </>
         }
-        sub="Daily drivers, crew cabs, classics, and the occasional Bentley — tint, paint protection film, ceramic coatings, correction, and the interiors nobody else wanted to touch. No stock photography anywhere on this site."
+        sub="Daily drivers, crew cabs, classics, and the occasional Bentley, tint, paint protection film, ceramic coatings, correction, and the interiors nobody else wanted to touch. No stock photography anywhere on this site."
         photo="coating-bentayga-side"
         compact
       />

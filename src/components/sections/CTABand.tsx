@@ -6,7 +6,7 @@ import RuleLabel from "@/components/ui/RuleLabel";
 export default function CTABand({
   eyebrow = "Next step",
   title = "Tell us the vehicle. We'll tell you the number.",
-  body = "Most tint jobs price instantly from our published rates. Coatings, film, and correction start with a quick look at the car — no obligation, no pressure, no upsell theater.",
+  body = "Most tint jobs price instantly from our published rates. Coatings, film, and correction start with a quick look at the car, with no obligation attached.",
   ctaLabel = "Build my quote",
   ctaHref = "/quote/",
 }: {
@@ -44,6 +44,9 @@ export default function CTABand({
                 <MessageSquare className="h-3.5 w-3.5" aria-hidden />
                 Or text a photo of your vehicle
               </a>
+              <p className="text-center font-mono text-[0.625rem] uppercase tracking-[0.14em] text-dim">
+                Texts answered same day during shop hours
+              </p>
             </div>
             <p className="mt-5 font-mono text-[0.625rem] uppercase leading-relaxed tracking-[0.14em] text-dim">
               {BRAND.street} · {BRAND.city}, {BRAND.state} {BRAND.zip}

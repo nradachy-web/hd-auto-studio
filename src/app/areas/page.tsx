@@ -10,7 +10,7 @@ import { CITIES } from "@/lib/constants";
 import type { PhotoId } from "@/lib/photos";
 
 export const metadata: Metadata = {
-  title: "Service Area — Whitmore Lake, Ann Arbor, Brighton & Livingston County",
+  title: "Service Area, Whitmore Lake, Ann Arbor, Brighton & Livingston County",
   description:
     "HD Auto Studio serves drivers across Washtenaw and Livingston County from one shop in Whitmore Lake. Measured drive distances from Ann Arbor, Brighton, South Lyon, Pinckney, Hamburg, and Dexter.",
   alternates: { canonical: "/areas/" },
@@ -30,7 +30,7 @@ export default function AreasPage() {
             Fifteen miles.
           </>
         }
-        sub="We don't do mobile work, so the honest question is how far you're driving. Every distance below is a measured road distance from that town centre to our door — not a marketing radius."
+        sub="We don't do mobile work, so the question is how far you're driving. Every distance below is a measured road distance from that town centre to our door, not a marketing radius."
         photo="shop-exterior"
         compact
       />
@@ -44,7 +44,7 @@ export default function AreasPage() {
             Hamburg inside fifteen.
           </p>
           <p>
-            Howell, Novi, and Ypsilanti are all outside that radius — around twenty
+            Howell, Novi, and Ypsilanti are all outside that radius, around twenty
             miles or more. We&apos;re happy to work on those vehicles, we&apos;re just
             not going to pretend we&apos;re local to them.
           </p>
@@ -84,7 +84,7 @@ export default function AreasPage() {
         <SectionHead
           eyebrow="Further out"
           title="Coming from further than that?"
-          intro="Plenty of vehicles come from Howell, Novi, Northville, Ypsilanti, and Ann Arbor's far side. For a coating or a full PPF install — work that needs an overnight cure anyway — the extra ten minutes rarely matters. For a front-window tint, it's your call."
+          intro="Plenty of vehicles come from Howell, Novi, Northville, Ypsilanti, and Ann Arbor's far side. For a coating or a full PPF install, work that needs an overnight cure anyway, the extra ten minutes rarely matters. For a front-window tint, it's your call."
         />
       </Section>
 

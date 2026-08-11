@@ -6,7 +6,7 @@ import CTABand from "@/components/sections/CTABand";
 import { FAQ_GENERAL, FAQ_TINT, SEO } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions — Tint, PPF, Coatings & Detailing",
+  title: "Frequently Asked Questions, Tint, PPF, Coatings & Detailing",
   description: SEO.faq.description,
   alternates: { canonical: "/faq/" },
 };
@@ -25,7 +25,7 @@ export default function FAQPage() {
             ask before booking
           </>
         }
-        sub="Timing, drop-off, pricing, warranties, cure times, and what we won't do. If your question isn't here, call or text — you'll get a straight answer either way."
+        sub="Timing, drop-off, pricing, warranties, cure times, and what we won't do. If your question isn't here, call or text, you'll get a straight answer either way."
         photo="tint-ram-trx"
         compact
       />

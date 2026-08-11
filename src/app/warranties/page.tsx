@@ -9,7 +9,7 @@ import { BRAND, WARRANTIES } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Window Film, PPF and Ceramic Coating Warranties, In Plain English",
   description:
-    "What each warranty on our work actually covers: LLumar film, GeoShield Ceramic Shield paint protection film, and System X ceramic coating — including the maintenance requirements and the parts most shops leave out.",
+    "What each warranty on our work actually covers: LLumar film, GeoShield Ceramic Shield paint protection film, and System X ceramic coating, including the maintenance requirements and the parts most shops leave out.",
   alternates: { canonical: "/warranties/" },
 };
 
@@ -27,7 +27,7 @@ export default function WarrantiesPage() {
             actually cover
           </>
         }
-        sub="Three manufacturers, three sets of terms, and a few conditions that rarely make it into a sales pitch. All of it is below — including the annual inspection requirement and the fact that a coating warranty doesn't transfer when you sell the car."
+        sub="Three manufacturers, three sets of terms, and a few conditions that rarely make it into a sales pitch. All of it is below, including the annual inspection requirement and the fact that a coating warranty doesn't transfer when you sell the car."
         photo="ppf-classic-pickup-rear"
         compact
         ctaLabel="Ask us anything"
@@ -39,7 +39,7 @@ export default function WarrantiesPage() {
           align="split"
           eyebrow="Why this page exists"
           title="Nobody else around here publishes their terms."
-          intro="Which is convenient, because the terms are where the interesting details live — the annual inspection fee, what transfers and what doesn't, and which defects are actually named. We'd rather you know all of it before you spend the money than discover it in year three."
+          intro="Which is convenient, because the terms are where the interesting details live, the annual inspection fee, what transfers and what doesn't, and which defects are actually named. We'd rather you know all of it before you spend the money than discover it in year three."
         />
       </Section>
 
@@ -108,7 +108,7 @@ export default function WarrantiesPage() {
                 Manufacturer warranties in this industry are administered through the
                 installing shop, and none of these three brands publishes complete
                 terms on a public web page. That means the certificate you get at
-                pickup <strong>is</strong> the warranty — keep it with the vehicle.
+                pickup <strong>is</strong> the warranty, keep it with the vehicle.
               </p>
               <p>
                 It also means you should be skeptical of any shop advertising terms it

@@ -46,7 +46,7 @@ const PROCESS = [
 const FAQ_PPF = [
   {
     q: "How long does paint protection film last?",
-    a: "The GeoShield Ceramic Shield we install carries a 10-year manufacturer warranty against delamination, yellowing, bubbling, and cracking. Real-world life depends on how the vehicle is driven and maintained. It isn't permanent — it's designed to be removed and replaced when it has done its job.",
+    a: "The GeoShield Ceramic Shield we install carries a 10-year manufacturer warranty against delamination, yellowing, bubbling, and cracking. Real-world life depends on how the vehicle is driven and maintained. It isn't permanent, it's designed to be removed and replaced when it has done its job.",
   },
   {
     q: "Will PPF damage my paint when it's removed?",
@@ -58,11 +58,11 @@ const FAQ_PPF = [
   },
   {
     q: "Is PPF worth it on a daily driver?",
-    a: "That's where it makes the most sense. Daily drivers see the highway miles, the parking-lot dings, and the Michigan winter road treatment. PPF reduces the damage in the areas that take it first — bumper, hood edge, mirrors, rockers.",
+    a: "That's where it makes the most sense. Daily drivers see the highway miles, the parking-lot dings, and the Michigan winter road treatment. PPF reduces the damage in the areas that take it first, bumper, hood edge, mirrors, rockers.",
   },
   {
     q: "Does PPF replace a ceramic coating?",
-    a: "Partly. The film we install is ceramic-infused, so the covered panels get gloss and hydrophobic behavior built in. It doesn't cover the panels that aren't filmed — plenty of customers do full front PPF plus a coating on the rest of the car, and plenty are perfectly happy with the film alone. We'll give you a straight recommendation based on how you drive it.",
+    a: "Partly. The film we install is ceramic-infused, so the covered panels get gloss and hydrophobic behavior built in. It doesn't cover the panels that aren't filmed, plenty of customers do full front PPF plus a coating on the rest of the car, and plenty are perfectly happy with the film alone. We'll give you a straight recommendation based on how you drive it.",
   },
   {
     q: "What doesn't PPF protect against?",
@@ -110,7 +110,7 @@ export default function PPFPage() {
             />
             <Prose className="mt-6">
               <p>
-                Paint protection film — PPF, or &ldquo;clear bra&rdquo; — is a
+                Paint protection film, PPF, or &ldquo;clear bra&rdquo;, is a
                 transparent urethane film applied over painted surfaces to absorb rock
                 chips, scratches, and everyday road damage. It goes where damage
                 actually happens: the bumper, the leading edge of the hood, the
@@ -119,7 +119,7 @@ export default function PPFPage() {
               <p>
                 Once installed it&apos;s close to invisible, and the film we use heals
                 its own swirls and light scratches with heat. It isn&apos;t a magic
-                shield and we won&apos;t sell it as one — but on a vehicle you intend
+                shield and we won&apos;t sell it as one, but on a vehicle you intend
                 to keep, it is the difference between a front end that looks four years
                 old and one that doesn&apos;t.
               </p>
@@ -166,7 +166,7 @@ export default function PPFPage() {
           align="split"
           eyebrow="Coverage and pricing"
           title="Three levels of coverage."
-          intro="Final pricing depends on vehicle size, paint condition, and exactly which panels you want covered. Coverage can be customised — these are the three most people start from."
+          intro="Final pricing depends on vehicle size, paint condition, and exactly which panels you want covered. Coverage can be customised, these are the three most people start from."
         />
         <div className="mt-10">
           <PpfTiers />
@@ -201,7 +201,7 @@ export default function PPFPage() {
               tone="light"
               eyebrow="Warranty"
               title="What the 10-year warranty actually covers."
-              intro="Delamination, yellowing, bubbling, and cracking — those four, named by the manufacturer. GeoShield doesn't publish the full terms publicly, so we hand you the paperwork rather than paraphrasing it."
+              intro="Delamination, yellowing, bubbling, and cracking, those four, named by the manufacturer. GeoShield doesn't publish the full terms publicly, so we hand you the paperwork rather than paraphrasing it."
             />
           </div>
           <div className="md:col-span-5">
@@ -227,7 +227,7 @@ export default function PPFPage() {
 
       <CTABand
         title="Not sure how much coverage you need?"
-        body="Send the vehicle and how you drive it. We'll recommend coverage based on that instead of quoting the biggest package by default — and we'll tell you if film isn't the right call for that paint."
+        body="Send the vehicle and how you drive it. We'll recommend coverage based on that instead of quoting the biggest package by default, and we'll tell you if film isn't the right call for that paint."
       />
     </>
   );

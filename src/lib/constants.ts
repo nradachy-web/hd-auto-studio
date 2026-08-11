@@ -1,5 +1,5 @@
 /**
- * HD AUTO STUDIO — single source of truth.
+ * HD AUTO STUDIO, single source of truth.
  *
  * Every price, warranty term, and service description below is taken
  * verbatim from the shop's own published material (hdautodetailing.com,
@@ -32,10 +32,10 @@ export const BRAND = {
   facebook: "https://www.facebook.com/hdautodetailing48169",
   siteUrl: "https://www.hdautodetailing.com",
   hours: [
-    { days: "Monday – Friday", time: "8:00 AM – 5:00 PM" },
+    { days: "Monday - Friday", time: "8:00 AM - 5:00 PM" },
     { days: "Saturday & Sunday", time: "By appointment only" },
   ],
-  hoursShort: "Mon–Fri 8–5 · Weekends by appointment",
+  hoursShort: "Mon-Fri 8-5 · Weekends by appointment",
   /** Schema.org openingHours format */
   hoursSchema: ["Mo-Fr 08:00-17:00"],
 } as const;
@@ -63,7 +63,6 @@ export const NAV_LINKS = [
       { label: "Car Window Tinting", href: "/window-tinting/" },
       { label: "Ceramic Window Tint", href: "/ceramic-window-tint/" },
       { label: "LLumar ATC vs CTX", href: "/llumar-window-film/" },
-      { label: "Michigan Tint Law", href: "/michigan-window-tint-law/" },
       { label: "Home Window Film", href: "/residential-window-film/" },
       { label: "Commercial Window Film", href: "/commercial-window-film/" },
     ],
@@ -85,7 +84,7 @@ export const NAV_LINKS = [
 ] as const;
 
 /* ============================================================
-   BODY TYPES — the spine of the price engine.
+   BODY TYPES, the spine of the price engine.
    Tint prices from the shop's published full-vehicle table.
    Detail prices from the shop's published "starting prices by
    vehicle size" table.
@@ -123,7 +122,7 @@ export const BODY_TYPES: BodyType[] = [
     examples: "Mustang, Camaro, Corvette, Challenger",
     tintDyed: 225,
     tintCeramic: 350,
-    tintTime: "2–3 hrs",
+    tintTime: "2-3 hrs",
     detailInterior: 300,
     detailFull: 425,
     detailExterior: 200,
@@ -135,7 +134,7 @@ export const BODY_TYPES: BodyType[] = [
     examples: "Accord, Malibu, 3-Series, Model 3",
     tintDyed: 350,
     tintCeramic: 500,
-    tintTime: "3–4 hrs",
+    tintTime: "3-4 hrs",
     detailInterior: 300,
     detailFull: 425,
     detailExterior: 200,
@@ -147,7 +146,7 @@ export const BODY_TYPES: BodyType[] = [
     examples: "Regular cab F-150, Silverado, Ram",
     tintDyed: 200,
     tintCeramic: 325,
-    tintTime: "1–2 hrs",
+    tintTime: "1-2 hrs",
     detailInterior: 300,
     detailFull: 450,
     detailExterior: 200,
@@ -159,7 +158,7 @@ export const BODY_TYPES: BodyType[] = [
     examples: "Crew cab F-150, Silverado, Ram, Tacoma",
     tintDyed: 275,
     tintCeramic: 400,
-    tintTime: "1.5–2 hrs",
+    tintTime: "1.5-2 hrs",
     detailInterior: 300,
     detailFull: 450,
     detailExterior: 200,
@@ -171,7 +170,7 @@ export const BODY_TYPES: BodyType[] = [
     examples: "RAV4, Equinox, CR-V, Explorer",
     tintDyed: 325,
     tintCeramic: 450,
-    tintTime: "2–3 hrs",
+    tintTime: "2-3 hrs",
     detailInterior: 325,
     detailFull: 475,
     detailExterior: 225,
@@ -183,7 +182,7 @@ export const BODY_TYPES: BodyType[] = [
     examples: "Tahoe, Suburban, Expedition, Yukon",
     tintDyed: 350,
     tintCeramic: 500,
-    tintTime: "2–3 hrs",
+    tintTime: "2-3 hrs",
     detailInterior: 350,
     detailFull: 475,
     detailExterior: 225,
@@ -195,7 +194,7 @@ export const BODY_TYPES: BodyType[] = [
     examples: "Odyssey, Sienna, Pacifica, Carnival",
     tintDyed: 375,
     tintCeramic: 550,
-    tintTime: "3–4 hrs",
+    tintTime: "3-4 hrs",
     detailInterior: 375,
     detailFull: 525,
     detailExterior: 250,
@@ -211,7 +210,7 @@ export const TINT_ADDONS = {
 
 export const TINT_NOTES = [
   "Full-vehicle pricing covers all side and back windows. It does not include the full windshield, sunroof, or removal of existing tint.",
-  "Sedan pricing can vary by year, make, and model — call to confirm.",
+  "Sedan pricing can vary by year, make, and model, call to confirm.",
   "Classic vehicles are quoted individually.",
   "Final pricing depends on vehicle type, number of windows, and film selection. Exact pricing is confirmed before scheduling.",
 ] as const;
@@ -231,7 +230,7 @@ export const TINT_FILMS = [
     points: [
       "Clean, factory-style appearance",
       "UV protection",
-      "Color stable — won't fade or discolor",
+      "Color stable, won't fade or discolor",
       "Cost-effective option",
     ],
   },
@@ -246,7 +245,7 @@ export const TINT_FILMS = [
       "Superior heat rejection",
       "Clear visibility, no haze",
       "Maximum heat control compared to dyed film",
-      "Signal friendly — no interference with GPS or phones",
+      "Signal friendly, no interference with GPS or phones",
     ],
   },
   {
@@ -260,7 +259,7 @@ export const TINT_FILMS = [
       "Reduces glare",
       "Improves driving comfort",
       "Installed professionally",
-      "Typically 1.5–2 hours",
+      "Typically 1.5-2 hours",
     ],
   },
 ] as const;
@@ -287,7 +286,7 @@ export const COATINGS = [
     warranty: "6-year System X warranty",
     fromPrice: 1400,
     blurb:
-      "A longer-lasting coating formulated for increased durability, stronger hydrophobic performance, and improved gloss retention — for owners who want extended protection without stepping into a lifetime-tier product.",
+      "A longer-lasting coating formulated for increased durability, stronger hydrophobic performance, and improved gloss retention, for owners who want extended protection without stepping into a lifetime-tier product.",
     bestFor: "Long-term ownership and vehicles that live outside",
     featured: true,
   },
@@ -305,14 +304,14 @@ export const COATINGS = [
 ] as const;
 
 export const COATING_NOTES = [
-  "Every ceramic coating includes proper paint preparation and at least one stage of machine polishing — coatings preserve paint as it is, so prep is what determines the result.",
+  "Every ceramic coating includes proper paint preparation and at least one stage of machine polishing, coatings preserve paint as it is, so prep is what determines the result.",
   "Starting prices include one stage of paint correction plus the coating application.",
   "Final pricing is determined by vehicle size, paint condition, and the level of correction required.",
   "System X warranty coverage requires a warranty card registered within 30 days, plus an annual inspection within 30 days either side of the anniversary date.",
 ] as const;
 
 /* ============================================================
-   WARRANTIES — plain-English terms.
+   WARRANTIES, plain-English terms.
 
    Every line below is sourced from the manufacturer's own
    published material. Where a manufacturer does not publish a
@@ -333,7 +332,7 @@ export const WARRANTIES = [
     ],
     excludes: ["Accidental damage", "Damage from improper cleaning"],
     notes: [
-      "*Certain restrictions apply — see dealer for warranty details. That asterisk is LLumar's, and we carry it rather than hide it.",
+      "*Certain restrictions apply, see dealer for warranty details. That asterisk is LLumar's, and we carry it rather than hide it.",
       "LLumar does not publish a public warranty document, so ask us for the certificate that comes with your install and keep it with the vehicle.",
       "Transferable coverage is tied to LLumar's FormulaOne® line, sold only through SelectPro™ dealers. We install ATC and CTX, so don't assume transfer without asking.",
     ],
@@ -378,7 +377,7 @@ export const WARRANTIES = [
 ] as const;
 
 /* ============================================================
-   FILM PERFORMANCE — Eastman's published data for the two
+   FILM PERFORMANCE, Eastman's published data for the two
    automotive lines this shop installs. Values measured on
    single-pane 1/4" clear glass per NFRC guidelines.
    ============================================================ */
@@ -395,7 +394,7 @@ export interface FilmSpec {
   glare: number;
 }
 
-/** LLumar ATC — color-stable dyed. Note shade name ≠ measured VLT. */
+/** LLumar ATC, color-stable dyed. Note shade name ≠ measured VLT. */
 export const ATC_SPECS: FilmSpec[] = [
   { shade: "ATC 05", vlt: 5, tser: 44, ir: 22, uv: ">99", glare: 94 },
   { shade: "ATC 15", vlt: 18, tser: 40, ir: 22, uv: ">99", glare: 79 },
@@ -406,7 +405,7 @@ export const ATC_SPECS: FilmSpec[] = [
   { shade: "ATC 50", vlt: 60, tser: 28, ir: 22, uv: ">99", glare: 32 },
 ];
 
-/** LLumar CTX — ceramic. There is no CTX 20. */
+/** LLumar CTX, ceramic. There is no CTX 20. */
 export const CTX_SPECS: FilmSpec[] = [
   { shade: "CTX 05", vlt: 5, tser: 58, ir: 50, uv: ">99", glare: 94 },
   { shade: "CTX 15", vlt: 20, tser: 53, ir: 49, uv: ">99", glare: 78 },
@@ -417,85 +416,6 @@ export const CTX_SPECS: FilmSpec[] = [
   { shade: "CTX 50", vlt: 55, tser: 43, ir: 48, uv: ">99", glare: 37 },
 ];
 
-/* ============================================================
-   MICHIGAN WINDOW TINT LAW — MCL 257.709.
-   Verified against the statute, MSP's Traffic Laws FAQ, and the
-   Michigan Traffic Benchbook on 2026-08-11. Unchanged since
-   2010 PA 258. Every claim here is quotable.
-   ============================================================ */
-
-export const TINT_LAW = {
-  statute: "MCL 257.709",
-  statuteUrl:
-    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-709",
-  mspUrl: "https://www.michigan.gov/msp/services/safetytips/traffic-laws-faqs",
-  verifiedOn: "August 2026",
-  headline:
-    "Michigan's tint law is a location law, not a darkness law. There is no VLT percentage anywhere in the statute.",
-  positions: [
-    {
-      window: "Rear side windows",
-      rule: "Any darkness",
-      detail:
-        "No VLT limit at all. 5% limo is legal. The only restriction is reflectance — film that creates 35% or more total solar reflectance is prohibited, which rules out silver and gold mirrored films.",
-      status: "open" as const,
-    },
-    {
-      window: "Rear windshield",
-      rule: "Any darkness",
-      detail:
-        "Same as the rear sides. If rear visibility is obstructed, the vehicle needs two outside rearview mirrors, one on each side — which virtually every modern vehicle already has.",
-      status: "open" as const,
-    },
-    {
-      window: "Front side windows",
-      rule: "Top 4 inches only",
-      detail:
-        "Michigan prohibits aftermarket film on the windows immediately adjacent to the driver and front passenger, except a strip along the top edge. Reflective and non-reflective film are both named, so film darkness is irrelevant — even a 70% clear ceramic is not permitted below that line.",
-      status: "restricted" as const,
-    },
-    {
-      window: "Windshield",
-      rule: "Top 4 inches or the shade band",
-      detail:
-        "Whichever is closer to the top. Michigan's statute says \"shade band,\" not the AS-1 line other states use — so if your factory shade band stops three inches down, three inches is your limit.",
-      status: "restricted" as const,
-    },
-  ],
-  exemptions: [
-    {
-      title: "Medical exemption",
-      body: "A physician or optometrist can determine that a special window treatment is a medical necessity for someone light sensitive or photosensitive. You carry a signed letter in the vehicle. There is no state form, no permit, and no sticker — anyone selling you an \"exemption application\" is selling you nothing.",
-      cite: "MCL 257.709(3)(e)",
-    },
-    {
-      title: "Out-of-state vehicles",
-      body: "Section 709 does not apply to a vehicle registered in another state, territory, country, or province. It still has to satisfy its home state's law, and this is not a loophole for registering a Michigan car elsewhere.",
-      cite: "MCL 257.709(3)(d)",
-    },
-    {
-      title: "Factory privacy glass",
-      body: "Factory smoked or tinted glass on the rear is expressly allowed, and because Michigan sets no rear darkness limit, adding film over it is not a violation either.",
-      cite: "MCL 257.709(3)(b)",
-    },
-  ],
-  penalty: {
-    type: "Civil infraction",
-    detail:
-      "Not a crime and not a moving violation. The maximum civil fine is $100, court costs are capped at $100, and there's a mandatory $40 justice system assessment — roughly $240 worst case, and most district courts post far less.",
-    points:
-      "No points. The Court of Appeals settled that in People v Pitts, 222 Mich App 260 (1997), and the Michigan Traffic Benchbook lists tinted windows among equipment violations for which no points may be assessed.",
-    cites: "MCL 257.683(6), MCL 257.907",
-  },
-  myth: {
-    claim: "Michigan requires 35% VLT on the front windows.",
-    truth:
-      "It doesn't. The only 35% in the statute is a solar reflectance ceiling that applies to the rear window and side windows behind the driver. Most \"Michigan tint law\" articles online repeat the 35% VLT number, and every one of them is wrong — Michigan State Police put it plainly: the state \"does not have a specification for the darkness of the window application.\"",
-  },
-  disclaimer:
-    "This page summarizes MCL 257.709 as of August 2026 and is not legal advice. Read the statute yourself, or ask your district court, before making a decision based on it.",
-} as const;
-
 export const PPF_PACKAGES = [
   {
     id: "partial-front",
@@ -505,7 +425,7 @@ export const PPF_PACKAGES = [
       "Entry-level protection for the areas most likely to take damage from daily driving and highway use.",
     includes: [
       "Full front bumper",
-      'Partial hood (typically the front 18–24")',
+      'Partial hood (typically the front 18-24")',
       "Painted mirror caps",
     ],
     bestFor:
@@ -556,7 +476,7 @@ export const PPF_AREAS = [
 export const CORRECTION_LEVELS = [
   {
     id: "level-1",
-    name: "Level 1 — One-Step",
+    name: "Level 1, One-Step",
     fromPrice: 500,
     blurb:
       "A single-stage machine polish designed to significantly improve the overall appearance of the paint. Included with all ceramic coating jobs.",
@@ -574,7 +494,7 @@ export const CORRECTION_LEVELS = [
   },
   {
     id: "level-2",
-    name: "Level 2 — Two-Step",
+    name: "Level 2, Two-Step",
     fromPrice: 900,
     blurb:
       "A multi-stage correction that includes a compounding step to remove deeper defects, followed by a finishing polish to refine the paint.",
@@ -593,7 +513,7 @@ export const CORRECTION_LEVELS = [
   },
   {
     id: "level-3",
-    name: "Level 3 — Three-Step",
+    name: "Level 3, Three-Step",
     fromPrice: 1500,
     blurb:
       "Our most intensive process, for heavily damaged or neglected paint. May include spot wet sanding where appropriate to safely reduce deep clear coat defects before multi-stage polishing.",
@@ -630,7 +550,7 @@ export const DETAIL_SERVICES = [
     id: "interior",
     name: "Interior Detailing",
     fromPrice: 300,
-    time: "3–6 hours",
+    time: "3-6 hours",
     points: [
       "Seats, carpets, and floor mats deep cleaned with professional extraction and agitation to pull out embedded dirt, stains, and odor",
       "Plastics, vinyl, leather, and trim cleaned and conditioned to restore appearance and help prevent drying or discoloration",
@@ -641,7 +561,7 @@ export const DETAIL_SERVICES = [
     id: "full",
     name: "Full Interior & Exterior",
     fromPrice: 425,
-    time: "5–7 hours",
+    time: "5-7 hours",
     featured: true,
     points: [
       "Complete interior detail tailored to the condition of the vehicle",
@@ -653,7 +573,7 @@ export const DETAIL_SERVICES = [
     id: "exterior",
     name: "Exterior Detailing",
     fromPrice: 200,
-    time: "2–4 hours",
+    time: "2-4 hours",
     points: [
       "Wheels, tires, wheel wells, and exterior trim cleaned of brake dust, road grime, and buildup",
       "Safe hand wash and decontamination of painted surfaces",
@@ -703,7 +623,7 @@ export const ARCHITECTURAL_FILMS = [
     name: "White Frost",
     type: "Decorative privacy film",
     blurb:
-      "A frosted decorative film that diffuses natural light for privacy without blocking it — common on conference rooms, entries, and glass partitions.",
+      "A frosted decorative film that diffuses natural light for privacy without blocking it, common on conference rooms, entries, and glass partitions.",
     specs: [
       { label: "Light transmission", value: "58%" },
       { label: "UV rejection", value: "99%" },
@@ -727,7 +647,7 @@ export const SERVICES = [
     fromNote: "2 front windows",
     line: "Computer-cut LLumar film, installed in-house.",
     blurb:
-      "Dyed or ceramic LLumar film for cars, trucks, and SUVs. Cuts glare, blocks UV, protects the interior, and makes summer driving bearable — backed by a nationwide lifetime film warranty.",
+      "Dyed or ceramic LLumar film for cars, trucks, and SUVs. Cuts glare, blocks UV, protects the interior, and makes summer driving bearable, backed by a nationwide lifetime film warranty.",
   },
   {
     id: "paint-protection-film",
@@ -738,7 +658,7 @@ export const SERVICES = [
     fromNote: "partial front",
     line: "Clear armor for the panels that take the hits.",
     blurb:
-      "A clear, self-healing film over the bumper, hood, fenders, and mirrors — the areas rock chips find first. Ceramic-infused, and backed by a 10-year GeoShield manufacturer warranty.",
+      "A clear, self-healing film over the bumper, hood, fenders, and mirrors, the areas rock chips find first. Ceramic-infused, and backed by a 10-year GeoShield manufacturer warranty.",
   },
   {
     id: "ceramic-coating",
@@ -771,7 +691,7 @@ export const SERVICES = [
     fromNote: "exterior detail",
     line: "Real-world messes, handled properly.",
     blurb:
-      "Interior extraction, exterior decontamination, and everything in between — dirt, spills, road salt, pet hair, and the buildup a car wash never touches.",
+      "Interior extraction, exterior decontamination, and everything in between, dirt, spills, road salt, pet hair, and the buildup a car wash never touches.",
   },
   {
     id: "home-business",
@@ -782,7 +702,7 @@ export const SERVICES = [
     fromNote: "quoted per project",
     line: "Solar control and privacy for glass that isn't on a car.",
     blurb:
-      "Dual reflective, decorative, and privacy films for homes, offices, schools, and government buildings — heat rejection, glare control, and UV protection for interiors.",
+      "Dual reflective, decorative, and privacy films for homes, offices, schools, and government buildings, heat rejection, glare control, and UV protection for interiors.",
   },
 ] as const;
 
@@ -795,7 +715,7 @@ export const SERVICE_OPTIONS = [
   { id: "paint-correction", label: "Paint Correction" },
   { id: "detailing", label: "Interior / Exterior Detailing" },
   { id: "home-business", label: "Home or Business Film" },
-  { id: "not-sure", label: "Not sure yet — need advice" },
+  { id: "not-sure", label: "Not sure yet, need advice" },
 ] as const;
 
 /* ============================================================
@@ -821,7 +741,7 @@ export const DIFFERENTIATORS = [
   {
     n: "04",
     title: "Controlled shop, not a driveway",
-    body: "Tint, film, coatings, and correction all happen in a lit, temperature-controlled shop. That's why results are consistent — and why we don't do mobile.",
+    body: "Tint, film, coatings, and correction all happen in a lit, temperature-controlled shop. That's why results are consistent, and why we don't do mobile.",
   },
 ] as const;
 
@@ -829,7 +749,7 @@ export const PROCESS_STEPS = [
   {
     n: "01",
     title: "Tell us the vehicle",
-    body: "Year, make, model, and what you want done. Call, text, or use the quote builder — it prices most tint jobs instantly.",
+    body: "Year, make, model, and what you want done. Call, text, or use the quote builder, it prices most tint jobs instantly.",
   },
   {
     n: "02",
@@ -844,18 +764,18 @@ export const PROCESS_STEPS = [
   {
     n: "04",
     title: "Leave knowing the aftercare",
-    body: "Cure times, wash guidance, and warranty registration get walked through at pickup — not emailed later and forgotten.",
+    body: "Cure times, wash guidance, and warranty registration get walked through at pickup, not emailed later and forgotten.",
   },
 ] as const;
 
 export const WHAT_TO_EXPECT = [
   "Appointments are scheduled around your vehicle and the services selected.",
-  "Select window tint services may be available same or next day — call for availability.",
+  "Select window tint services may be available same or next day, call for availability.",
   "Service time varies; some vehicles and services require an overnight stay.",
   "You're welcome to wait in our lobby for shorter services.",
   "Secure overnight key drop available, with parking behind the building.",
   "Clear communication before, during, and after your appointment.",
-  "No high-pressure upsells — only services we genuinely recommend.",
+  "No high-pressure upsells, only services we genuinely recommend.",
 ] as const;
 
 /**
@@ -901,7 +821,7 @@ export const REVIEWS: Review[] = [
     name: "John Sparkman",
     meta: "Local Guide · 15 reviews",
     when: "a year ago",
-    text: "I've had five of my vehicles ceramic coated by HD Automotive Detailing, and every experience has been exceptional. Their attention to detail is unmatched — each car comes out looking better than brand new. The ceramic coating finish is flawless and long-lasting, and they never cut corners. Their window tinting service is just as impressive. The quality of the tint, precision of the installation, and clean finish make a huge difference both in appearance and comfort.",
+    text: "I've had five of my vehicles ceramic coated by HD Automotive Detailing, and every experience has been exceptional. Their attention to detail is unmatched, each car comes out looking better than brand new. The ceramic coating finish is flawless and long-lasting, and they never cut corners. Their window tinting service is just as impressive. The quality of the tint, precision of the installation, and clean finish make a huge difference both in appearance and comfort.",
     tags: ["coating", "tint", "home"],
     source: "Google",
   },
@@ -991,10 +911,10 @@ export const RATING = {
 /**
  * Distances and drive times are measured road distances from each city
  * centre to 10170 Industrial Drive (OSRM routing, free-flow traffic,
- * 2026-08-11) — not estimates. Round them down in copy, never up.
+ * 2026-08-11), not estimates. Round them down in copy, never up.
  *
  * Howell (19.6 mi) and Novi (23.7 mi) are deliberately absent: they fall
- * outside the 13–15 mile radius Justin specified, and a city page for a
+ * outside the 13-15 mile radius Justin specified, and a city page for a
  * town we can't reasonably claim is exactly the thin-page pattern Google
  * treats as doorway abuse.
  */
@@ -1007,7 +927,7 @@ export interface City {
   route: string;
   /** why this city's drivers specifically end up here */
   angle: string;
-  /** second paragraph — service mix that actually fits the area */
+  /** second paragraph, service mix that actually fits the area */
   detail: string;
   faq: { q: string; a: string };
   photo: string;
@@ -1023,12 +943,12 @@ export const CITIES: City[] = [
     minutes: 20,
     route: "US-23 north to exit 49, then west on Nine Mile to Industrial Drive",
     angle:
-      "Ann Arbor has plenty of places that will sell you window film. It has very few that will show you the price before you call, install it indoors in a controlled bay, and tell you exactly what Michigan law allows on the front glass. That's the drive worth twenty minutes up US-23.",
+      "Ann Arbor has plenty of places that will sell you window film. Very few will show you the price before you call, and fewer still install every job indoors in a controlled bay. That's the drive worth twenty minutes up US-23.",
     detail:
-      "A lot of Ann Arbor cars live outside — permit lots, structures with open decks, and street parking that faces west all afternoon. That's the case for ceramic film rather than dyed: LLumar CTX rejects up to 58% of total solar energy instead of ATC's 44%, which is the difference you feel getting into a car that sat out all day on Thompson Street.",
+      "A lot of Ann Arbor cars live outside, permit lots, structures with open decks, and street parking that faces west all afternoon. That's the case for ceramic film rather than dyed: LLumar CTX rejects up to 58% of total solar energy instead of ATC's 44%, which is the difference you feel getting into a car that sat out all day on Thompson Street.",
     faq: {
       q: "Do you get a lot of Ann Arbor customers?",
-      a: "Enough that the drive is well worn. We're 13.6 miles from downtown — about 20 minutes up US-23 with no traffic. Front-window tint takes under an hour, so most Ann Arbor customers wait in the lobby rather than arranging a ride home.",
+      a: "Enough that the drive is well worn. We're 13.6 miles from downtown, about 20 minutes up US-23 with no traffic. Front-window tint takes under an hour, so most Ann Arbor customers wait in the lobby rather than arranging a ride home.",
     },
     photo: "tint-mustang-dark",
     reviewTag: "tint",
@@ -1041,12 +961,12 @@ export const CITIES: City[] = [
     minutes: 14,
     route: "US-23 south from Grand River Avenue, exit at Nine Mile Road",
     angle:
-      "Brighton is the closest real town to the shop — 7.6 miles, about 14 minutes down US-23. Close enough that dropping a vehicle off in the morning and picking it up the same afternoon is normal, not a favor.",
+      "Brighton is the closest real town to the shop, 7.6 miles, about 14 minutes down US-23. Close enough that dropping a vehicle off in the morning and picking it up the same afternoon is normal, not a favor.",
     detail:
-      "Brighton runs on trucks and SUVs, and that's where the pricing math gets friendly: a four-door pickup is the cheapest full-vehicle tint on our board at $275 dyed, because there's less glass than a sedan. Ceramic coating and paint protection film are the other two reasons Brighton drivers make the trip — both need an indoor bay and an overnight cure, which nobody's driveway provides in a Michigan winter.",
+      "Brighton runs on trucks and SUVs, and that's where the pricing math gets friendly: a four-door pickup is the cheapest full-vehicle tint on our board at $275 dyed, because there's less glass than a sedan. Ceramic coating and paint protection film are the other two reasons Brighton drivers make the trip, both need an indoor bay and an overnight cure, which nobody's driveway provides in a Michigan winter.",
     faq: {
       q: "How far is HD Auto Studio from Brighton?",
-      a: "7.6 miles — about 14 minutes down US-23. We're at 10170 Industrial Drive in Whitmore Lake, just off Main Street, with parking and a secure key drop behind the building for after-hours drop-off.",
+      a: "7.6 miles, about 14 minutes down US-23. We're at 10170 Industrial Drive in Whitmore Lake, just off Main Street, with parking and a secure key drop behind the building for after-hours drop-off.",
     },
     photo: "tint-ram-2500",
     reviewTag: "tint",
@@ -1061,10 +981,10 @@ export const CITIES: City[] = [
     angle:
       "South Lyon sits between two options: drive east into the Novi corridor and pay corridor prices, or drive 10.5 miles west and get published pricing from the person actually doing the work. Same films, shorter list of people touching your car.",
     detail:
-      "Most South Lyon vehicles come in for tint, and a good share come back later for a coating on a new purchase. Because we're a shop and not a mobile setup, correction and coating work gets the lighting and the overnight cure it needs — the two things that decide whether a coating looks right in year three.",
+      "Most South Lyon vehicles come in for tint, and a good share come back later for a coating on a new purchase. Because we're a shop and not a mobile setup, correction and coating work gets the lighting and the overnight cure it needs, the two things that decide whether a coating looks right in year three.",
     faq: {
       q: "Is it worth driving from South Lyon instead of going toward Novi?",
-      a: "It's 10.5 miles and about 19 minutes. What you get for it is a published price sheet, film brands named on the page, and a shop that isn't stacking six cars a day. If the Novi shops quote you a number, bring it — we'll tell you honestly whether ours is different.",
+      a: "It's 10.5 miles and about 19 minutes. What you get for it is a published price sheet, film brands named on the page, and a shop that isn't stacking six cars a day. If the Novi shops quote you a number, bring it, we'll tell you honestly whether ours is different.",
     },
     photo: "tint-camaro-blue",
     reviewTag: "tint",
@@ -1077,12 +997,12 @@ export const CITIES: City[] = [
     minutes: 16,
     route: "M-36 east through Hamburg to Whitmore Lake",
     angle:
-      "Pinckney and the chain-of-lakes area is nine miles west on M-36 — about 16 minutes. Lake country means vehicles that live in the sun, tow in the summer, and sit in road salt from December through March.",
+      "Pinckney and the chain-of-lakes area is nine miles west on M-36, about 16 minutes. Lake country means vehicles that live in the sun, tow in the summer, and sit in road salt from December through March.",
     detail:
-      "That combination is exactly what ceramic film and coatings are for. Michigan puts no darkness limit on anything behind the driver, so a tow vehicle can go as dark as you want in the back for the boat and the dog, and the heat rejection is where CTX earns its premium. Salt is the other half: a coating makes winter washing far less of a fight, and an exterior detail in April undoes most of what the season did.",
+      "That combination is exactly what ceramic film and coatings are for. Tow rigs usually go dark on the back half, and the heat rejection is where CTX earns its premium. Salt is the other half: a coating makes winter washing far less of a fight, and an exterior detail in April undoes most of what the season did.",
     faq: {
       q: "Do you tint trucks and SUVs used for towing?",
-      a: "Regularly. Rear side windows and back glass have no legal darkness limit in Michigan, so you can go as dark as you like behind the driver. Trailer mirrors and factory privacy glass don't change the pricing — a four-door pickup starts at $275 dyed, $400 ceramic.",
+      a: "Regularly. Trailer mirrors and factory privacy glass don't change the pricing. A four-door pickup starts at $275 dyed and $400 ceramic, and dark shades on the back half are the most common build on a tow rig.",
     },
     photo: "tint-silverado-blue",
     reviewTag: "tint",
@@ -1100,7 +1020,7 @@ export const CITIES: City[] = [
       "Being this close changes what's practical. You can drop a car for an interior detail and walk back for it. You can bring a vehicle in for a coating inspection without setting aside an afternoon. And for the annual System X inspection that keeps a coating warranty valid, being seven minutes out means it actually gets done.",
     faq: {
       q: "Can I get same-day tint in Hamburg?",
-      a: "Often, yes — front-window work is usually under an hour, and we can sometimes fit it in same or next day depending on the vehicle and film. Call or text (734) 408-1389 and we'll tell you what's actually open rather than what the online calendar shows.",
+      a: "Often, yes, front-window work is usually under an hour, and we can sometimes fit it in same or next day depending on the vehicle and film. Call or text (734) 408-1389 and we'll tell you what's actually open rather than what the online calendar shows.",
     },
     photo: "tint-explorer",
     reviewTag: "tint",
@@ -1113,12 +1033,12 @@ export const CITIES: City[] = [
     minutes: 19,
     route: "North Territorial Road east to US-23 north",
     angle:
-      "Dexter is 11.8 miles southwest — about 19 minutes on North Territorial. Most of what comes from Dexter isn't tint; it's paint. Correction, coatings, and film on vehicles people intend to keep.",
+      "Dexter is 11.8 miles southwest, about 19 minutes on North Territorial. Most of what comes from Dexter isn't tint; it's paint. Correction, coatings, and film on vehicles people intend to keep.",
     detail:
-      "That work can't be done well outdoors. Paint correction needs controlled lighting to even see the defects you're removing, and a ceramic coating needs a dry, temperature-stable overnight cure to bond properly. We run every correction and coating job in the shop, on our schedule, one vehicle at a time — which is why coatings here start with an inspection rather than a price over the phone.",
+      "That work can't be done well outdoors. Paint correction needs controlled lighting to even see the defects you're removing, and a ceramic coating needs a dry, temperature-stable overnight cure to bond properly. We run every correction and coating job in the shop, on our schedule, one vehicle at a time, which is why coatings here start with an inspection rather than a price over the phone.",
     faq: {
       q: "Do I need paint correction before a ceramic coating?",
-      a: "At least one stage, and it's included in every coating we sell. A coating preserves paint exactly as it is on the day it's applied — swirls and all — so skipping the polish locks in the defects for the life of the coating.",
+      a: "At least one stage, and it's included in every coating we sell. A coating preserves paint exactly as it is on the day it's applied, swirls and all, so skipping the polish locks in the defects for the life of the coating.",
     },
     photo: "coating-audi-q8",
     reviewTag: "coating",
@@ -1129,14 +1049,14 @@ export const CITIES: City[] = [
     county: "Northfield Township, Washtenaw County",
     miles: 4.8,
     minutes: 10,
-    route: "you're already here — Main Street to Industrial Drive",
+    route: "you're already here, Main Street to Industrial Drive",
     angle:
       "This is home. The shop has been at 10170 Industrial Drive since long before anyone was searching for it, and most of the work that comes through the door is a neighbor, or a neighbor's referral, or the same customer with their next vehicle.",
     detail:
       "Local means a few practical things: we can look at a vehicle before quoting it, you can stop in during shop hours without an appointment just to ask, and the annual coating inspections that keep a warranty valid are a ten-minute errand instead of a project.",
     faq: {
       q: "Can I stop by without an appointment?",
-      a: "To ask questions or have something looked at, absolutely — we're in Monday through Friday, 8 to 5. Actual work is by appointment so every vehicle gets the time it needs, and weekends are available by arrangement.",
+      a: "To ask questions or have something looked at, absolutely, we're in Monday through Friday, 8 to 5. Actual work is by appointment so every vehicle gets the time it needs, and weekends are available by arrangement.",
     },
     photo: "shop-front",
     reviewTag: "home",
@@ -1144,13 +1064,13 @@ export const CITIES: City[] = [
 ];
 
 /* ============================================================
-   FAQ — verbatim from the shop's published answers
+   FAQ, verbatim from the shop's published answers
    ============================================================ */
 
 export const FAQ_GENERAL = [
   {
     q: "Where are you located?",
-    a: "Our shop is at 10170 Industrial Drive, Whitmore Lake, MI 48189 — a short drive from Brighton, Hamburg, Pinckney, Ann Arbor, and the rest of Livingston and Washtenaw County.",
+    a: "Our shop is at 10170 Industrial Drive, Whitmore Lake, MI 48189, a short drive from Brighton, Hamburg, Pinckney, Ann Arbor, and the rest of Livingston and Washtenaw County.",
   },
   {
     q: "Do you require appointments?",
@@ -1174,18 +1094,18 @@ export const FAQ_GENERAL = [
   },
   {
     q: "Do you offer mobile detailing?",
-    a: "Most services are performed at our Whitmore Lake shop so we can control lighting, temperature, and results — especially for paint correction, ceramic coatings, window tint, and PPF. Limited mobile service may be available for select situations; ask and we'll tell you straight.",
+    a: "Most services are performed at our Whitmore Lake shop so we can control lighting, temperature, and results, especially for paint correction, ceramic coatings, window tint, and PPF. Limited mobile service may be available for select situations; ask and we'll tell you straight.",
   },
   {
     q: "How much do your services cost?",
-    a: "Every service page on this site lists real starting prices. Final pricing depends on vehicle size and condition — things like excessive pet hair, heavy staining, or neglect affect it. We confirm the exact number before anything is scheduled.",
+    a: "Every service page on this site lists real starting prices. Final pricing depends on vehicle size and condition, things like excessive pet hair, heavy staining, or neglect affect it. We confirm the exact number before anything is scheduled.",
   },
 ] as const;
 
 export const FAQ_TINT = [
   {
     q: "How long does window tint take?",
-    a: "Front door windows are typically completed in under an hour. Full windshield tint usually takes about 1.5–2 hours depending on the vehicle. Full vehicles take between 2–5 hours depending on vehicle type and which windows are being tinted.",
+    a: "Front door windows are typically completed in under an hour. Full windshield tint usually takes about 1.5-2 hours depending on the vehicle. Full vehicles take between 2-5 hours depending on vehicle type and which windows are being tinted.",
   },
   {
     q: "What's the difference between dyed and ceramic window tint?",
@@ -1225,7 +1145,7 @@ export const QUOTE = {
     },
     services: {
       header: "What are you after?",
-      helper: "Choose everything you're considering — we'll sort out the details.",
+      helper: "Choose everything you're considering, we'll sort out the details.",
     },
     contact: {
       header: "Where do we send it?",
@@ -1240,7 +1160,7 @@ export const QUOTE = {
   error:
     "That didn't send. Please try again, or call or text us and we'll take care of it.",
   trustMicro:
-    "No spam, no lists, no pressure. Your details are used to quote your vehicle and nothing else.",
+    "No spam and no mailing lists. Your details are used to quote your vehicle and nothing else.",
   smsConsent: {
     // A2P-compliant consent language, mirrored from the Midwest Tint build.
     marketing:
@@ -1259,7 +1179,7 @@ export const SEO = {
     title:
       "Window Tint, PPF & Ceramic Coating in Whitmore Lake, MI | HD Auto Studio",
     description:
-      "LLumar window tint from $125, GeoShield paint protection film, and System X ceramic coatings — installed in-house in Whitmore Lake, MI. Serving Ann Arbor, Brighton, South Lyon & Pinckney since 2017.",
+      "LLumar window tint from $125, GeoShield paint protection film, and System X ceramic coatings, installed in-house in Whitmore Lake, MI. Serving Ann Arbor, Brighton, South Lyon & Pinckney since 2017.",
   },
   windowTinting: {
     title: "Window Tinting in Whitmore Lake, MI | LLumar Film from $125",
@@ -1274,12 +1194,7 @@ export const SEO = {
   windshieldTint: {
     title: "Windshield Tint in Whitmore Lake, MI | From $150 | HD Auto Studio",
     description:
-      "Full windshield tint in dyed or ceramic film, installed in Whitmore Lake, MI. Cuts glare and cabin heat. Typically 1.5–2 hours. From $150 dyed, $225 ceramic.",
-  },
-  tintLaw: {
-    title: "Michigan Window Tint Law — What's Actually Legal in 2026",
-    description:
-      "A straight explanation of Michigan's window tint law: the 4-inch front window rule, rear window rules, reflectivity limits, medical exemptions, and penalties — from a Whitmore Lake tint shop.",
+      "Full windshield tint in dyed or ceramic film, installed in Whitmore Lake, MI. Cuts glare and cabin heat. Typically 1.5-2 hours. From $150 dyed, $225 ceramic.",
   },
   ppf: {
     title: "Paint Protection Film in Whitmore Lake, MI | PPF from $1,200",
@@ -1289,7 +1204,7 @@ export const SEO = {
   coating: {
     title: "Ceramic Coating in Whitmore Lake, MI | System X from $900",
     description:
-      "System X ceramic coatings in Whitmore Lake, MI — 3, 6, and 10-year options from $900. Every coating includes decontamination and machine polishing. Serving Ann Arbor, Brighton & Howell.",
+      "System X ceramic coatings in Whitmore Lake, MI, 3, 6, and 10-year options from $900. Every coating includes decontamination and machine polishing. Serving Ann Arbor, Brighton & Howell.",
   },
   correction: {
     title: "Paint Correction in Whitmore Lake, MI | From $500 | HD Auto Studio",
@@ -1314,25 +1229,25 @@ export const SEO = {
   gallery: {
     title: "Our Work | Window Tint, PPF & Ceramic Coating Gallery",
     description:
-      "Vehicles finished at HD Auto Studio in Whitmore Lake, Michigan — window tint, paint protection film, ceramic coatings, and paint correction on daily drivers, trucks, classics, and exotics.",
+      "Vehicles finished at HD Auto Studio in Whitmore Lake, Michigan, window tint, paint protection film, ceramic coatings, and paint correction on daily drivers, trucks, classics, and exotics.",
   },
   about: {
     title: "About HD Auto Studio | Whitmore Lake, MI Since 2017",
     description:
-      "Justin Warwick has run HD Auto Studio in Whitmore Lake since 2017. Not a volume shop, not a franchise — proper prep, honest recommendations, and clear expectations.",
+      "Justin Warwick has run HD Auto Studio in Whitmore Lake since 2017. Not a volume shop, not a franchise, proper prep, honest recommendations, and clear expectations.",
   },
   contact: {
     title: "Contact HD Auto Studio | Whitmore Lake, MI | (734) 408-1389",
     description:
-      "Call or text (734) 408-1389, or send your vehicle details for a quote. HD Auto Studio, 10170 Industrial Drive, Whitmore Lake, MI 48189. Mon–Fri 8–5.",
+      "Call or text (734) 408-1389, or send your vehicle details for a quote. HD Auto Studio, 10170 Industrial Drive, Whitmore Lake, MI 48189. Mon-Fri 8-5.",
   },
   faq: {
     title: "FAQ | Window Tint, Ceramic Coating & Detailing Questions",
     description:
-      "Answers about window tint, ceramic coatings, paint protection film, and detailing at HD Auto Studio in Whitmore Lake, MI — timing, pricing, warranties, drop-off, and aftercare.",
+      "Answers about window tint, ceramic coatings, paint protection film, and detailing at HD Auto Studio in Whitmore Lake, MI, timing, pricing, warranties, drop-off, and aftercare.",
   },
   quote: {
-    title: "Get a Quote — Tint, PPF, Coating & Detailing Pricing",
+    title: "Get a Quote, Tint, PPF, Coating & Detailing Pricing",
     description:
       "Build a quote for window tint, PPF, ceramic coating, correction, or detailing. Most tint jobs price instantly from our published rates.",
   },

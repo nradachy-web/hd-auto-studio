@@ -181,7 +181,7 @@ export default function QuoteForm() {
           headers: { "Content-Type": "application/json", Accept: "application/json" },
           body: JSON.stringify({
             access_key: WEB3FORMS_KEY,
-            subject: `New quote: ${contact.name} — ${vehicleStr}`,
+            subject: `New quote: ${contact.name}, ${vehicleStr}`,
             from_name: "HD Auto Studio Website",
             name: contact.name,
             phone: contact.phone,
@@ -502,7 +502,7 @@ export default function QuoteForm() {
                     <span className="font-semibold text-ink-text">
                       {BRAND.phoneDisplay}
                     </span>
-                    . Watch for that number — during shop hours it&apos;s usually the same
+                    . Watch for that number, during shop hours it&apos;s usually the same
                     day.
                   </p>
                 </div>

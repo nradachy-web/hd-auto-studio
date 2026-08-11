@@ -4,7 +4,7 @@ import { asset } from "@/lib/asset";
 
 interface Props {
   id: PhotoId;
-  /** overrides the registry alt — use when context makes a better description */
+  /** overrides the registry alt, use when context makes a better description */
   alt?: string;
   className?: string;
   /** responsive `sizes` hint; defaults to full viewport width */
@@ -23,7 +23,7 @@ function srcSet(id: PhotoId, ext: "avif" | "webp") {
 /**
  * Every photo on this site is a real job from the shop. Renditions are
  * pre-generated at build-prep time (scripts/process-photos.py) as AVIF and
- * WebP at four widths, so this is a plain <picture> — no runtime image
+ * WebP at four widths, so this is a plain <picture>, no runtime image
  * service, no layout shift, and AVIF saves roughly 25% over WebP on
  * photographic content like paint and gloss.
  *

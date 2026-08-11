@@ -6,7 +6,7 @@ import { GADS } from "@/lib/constants";
 
 /**
  * One delegated listener covers every tel:, sms:, and mailto: CTA on the
- * site — navbar, hero, sticky bar, footer, service pages, city pages — so
+ * site, navbar, hero, sticky bar, footer, service pages, city pages, so
  * any CTA added later is tracked without touching this file. Capture phase
  * so component handlers can't swallow the click first.
  *

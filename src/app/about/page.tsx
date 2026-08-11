@@ -9,7 +9,7 @@ import Photo from "@/components/ui/Photo";
 import { BRAND, SEO, WHAT_TO_EXPECT, reviewsFor } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "About the Shop — Formerly HD Automotive Detailing | Whitmore Lake MI",
+  title: "About the Shop, Formerly HD Automotive Detailing | Whitmore Lake MI",
   description: SEO.about.description,
   alternates: { canonical: "/about/" },
 };
@@ -66,7 +66,7 @@ export default function AboutPage() {
               <p>
                 We don&apos;t do mobile work, and that&apos;s deliberate. Film, coatings,
                 and correction all depend on controlled lighting, temperature, and a
-                clean environment. Consistent results come from a controlled space —
+                clean environment. Consistent results come from a controlled space,
                 which is exactly what a driveway isn&apos;t.
               </p>
             </Prose>

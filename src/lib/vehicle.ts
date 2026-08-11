@@ -8,7 +8,7 @@
  * a real tint price instead of "contact us for a quote."
  *
  * Classification is always shown back to the visitor and is always
- * overridable — an EPA class can't tell a regular cab from a crew cab.
+ * overridable, an EPA class can't tell a regular cab from a crew cab.
  */
 
 import type { BodyTypeId } from "./constants";
@@ -225,7 +225,7 @@ export function classify(model: string, vclass?: string): Classification {
     return {
       bodyType: "pickup-4door",
       confidence: "medium",
-      reason: "pickup — switch to 2-door if yours is a regular cab",
+      reason: "pickup, switch to 2-door if yours is a regular cab",
     };
   }
   if (has(m, FULL_SIZE_SUVS)) {
@@ -264,7 +264,7 @@ export function classify(model: string, vclass?: string): Classification {
   return {
     bodyType: "sedan",
     confidence: "low",
-    reason: "we couldn't tell — pick your body style",
+    reason: "we couldn't tell, pick your body style",
   };
 }
 

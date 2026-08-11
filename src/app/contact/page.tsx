@@ -24,7 +24,7 @@ export default function ContactPage() {
             <RuleLabel>Contact</RuleLabel>
             <h1 className="display-lg mt-6">Talk to the shop</h1>
             <p className="mt-5 leading-relaxed text-body">
-              You get Justin, not a call centre. Text is often fastest — send a photo
+              You get Justin, not a call centre. Text is often fastest, send a photo
               of the vehicle with what you want done and you&apos;ll usually have a
               number back the same day.
             </p>
@@ -126,7 +126,7 @@ export default function ContactPage() {
               <h3>Dropping off</h3>
               <p>
                 All work is by appointment so every vehicle gets the time it needs.
-                Shorter services — most front-window tint — you can wait for in the
+                Shorter services, most front-window tint, you can wait for in the
                 lobby. Longer work stays with us for the day or overnight.
               </p>
               <p>

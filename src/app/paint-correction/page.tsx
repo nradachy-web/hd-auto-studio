@@ -28,11 +28,11 @@ const FAQ_CORRECTION = [
   },
   {
     q: "Is paint correction safe for my vehicle?",
-    a: "When it's done correctly. Correction removes a very small, controlled amount of clear coat to level the surface. We won't attempt a correction that would compromise clear coat thickness — that's a permanent problem in exchange for a temporary improvement.",
+    a: "When it's done correctly. Correction removes a very small, controlled amount of clear coat to level the surface. We won't attempt a correction that would compromise clear coat thickness, that's a permanent problem in exchange for a temporary improvement.",
   },
   {
     q: "How long do the results last?",
-    a: "The correction itself is permanent — you removed the defects. Keeping it that way depends on how the car is washed. Most customers add a ceramic coating afterward to protect the finish they just paid for and make maintenance safer.",
+    a: "The correction itself is permanent, you removed the defects. Keeping it that way depends on how the car is washed. Most customers add a ceramic coating afterward to protect the finish they just paid for and make maintenance safer.",
   },
   {
     q: "Do I need a coating after correction?",
@@ -83,7 +83,7 @@ export default function PaintCorrectionPage() {
             <Prose className="mt-6">
               <p>
                 Paint correction is the process of removing defects from the clear
-                coat — swirl marks, light scratches, scuffs, oxidation, water spots,
+                coat, swirl marks, light scratches, scuffs, oxidation, water spots,
                 and general haze. Unlike a wax or glaze that temporarily masks them,
                 correction permanently refines the surface.
               </p>

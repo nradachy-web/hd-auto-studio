@@ -10,10 +10,11 @@ import {
   TINT_NOTES,
 } from "@/lib/constants";
 import { cn, money } from "@/lib/utils";
+import { RevealGroup, RevealItem } from "@/components/ui/Reveal";
 
 /* ---------------------------------------------------------------
    Published pricing. Nobody else in this market puts real numbers
-   on a page, so these tables are the site's sharpest weapon —
+   on a page, so these tables are the site's sharpest weapon,
    they run wide, plain, and un-gated on purpose.
    --------------------------------------------------------------- */
 
@@ -26,7 +27,7 @@ export function TintPriceTable({ showNotes = true }: { showNotes?: boolean }) {
             <tr>
               <th>Vehicle</th>
               <th className="text-right">Dyed · LLumar ATC</th>
-              <th className="text-right">Ceramic · LLumar CTX</th>
+              <th className="text-right">Ceramic · LLumar CTX <span className="ml-1 text-red">· most chosen</span></th>
               <th className="text-right">Shop time</th>
             </tr>
           </thead>
@@ -52,7 +53,7 @@ export function TintPriceTable({ showNotes = true }: { showNotes?: boolean }) {
                   Front two windows
                 </span>
                 <span className="mt-0.5 block text-[0.8125rem] text-muted">
-                  Subject to Michigan&apos;s front-window rule — see below
+                  Both front door windows, dyed or ceramic
                 </span>
               </td>
               <td className="num text-right">{money(TINT_ADDONS.frontTwoDyed)}</td>
@@ -67,14 +68,14 @@ export function TintPriceTable({ showNotes = true }: { showNotes?: boolean }) {
                   Full windshield
                 </span>
                 <span className="mt-0.5 block text-[0.8125rem] text-muted">
-                  Subject to Michigan&apos;s windshield rule — see below
+                  Full glass, dyed or ceramic film
                 </span>
               </td>
               <td className="num text-right">{money(TINT_ADDONS.windshieldDyed)}</td>
               <td className="num text-right text-red">
                 {money(TINT_ADDONS.windshieldCeramic)}
               </td>
-              <td className="num text-right text-muted">1.5–2 hrs</td>
+              <td className="num text-right text-muted">1.5-2 hrs</td>
             </tr>
           </tbody>
         </table>
@@ -113,15 +114,16 @@ export function TierCards({
   columns?: 2 | 3;
 }) {
   return (
-    <div
+    <RevealGroup
       className={cn(
         "grid gap-5",
         columns === 3 ? "md:grid-cols-3" : "md:grid-cols-2"
       )}
+      stagger={0.09}
     >
       {items.map((t) => (
+        <RevealItem key={t.id} className="h-full">
         <div
-          key={t.id}
           className={cn(
             "flex flex-col p-6 md:p-7",
             t.featured ? "plate border-t-[3px] border-t-red" : "plate-flat"
@@ -176,8 +178,9 @@ export function TierCards({
             </Link>
           </div>
         </div>
+        </RevealItem>
       ))}
-    </div>
+    </RevealGroup>
   );
 }
 

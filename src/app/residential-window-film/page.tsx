@@ -34,7 +34,7 @@ const FAQ_RES = [
   },
   {
     q: "How do I get a price?",
-    a: "Residential work is quoted per project — glass count, sizes, orientation, and which film. Send a message with the address and roughly how many windows, and we'll arrange a look.",
+    a: "Residential work is quoted per project, glass count, sizes, orientation, and which film. Send a message with the address and roughly how many windows, and we'll arrange a look.",
   },
 ];
 
@@ -81,7 +81,7 @@ export default function ResidentialFilmPage() {
               </p>
               <p>
                 It also handles the two problems people don&apos;t connect to their
-                windows — glare on screens and televisions, and the slow fading of
+                windows, glare on screens and televisions, and the slow fading of
                 floors, rugs, and artwork under UV exposure.
               </p>
               <p>
@@ -136,7 +136,7 @@ export default function ResidentialFilmPage() {
       <CTABand
         eyebrow="Residential quotes"
         title="Tell us which room is the problem."
-        body="Send the address, roughly how many windows, and what you're trying to fix — heat, glare, privacy, or fading. We'll arrange a measure and quote the project properly."
+        body="Send the address, roughly how many windows, and what you're trying to fix, heat, glare, privacy, or fading. We'll arrange a measure and quote the project properly."
         ctaLabel="Request a home quote"
       />
     </>

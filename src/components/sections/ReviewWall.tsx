@@ -1,9 +1,10 @@
 import { Star } from "lucide-react";
 import { BRAND, RATING, REVIEWS, type Review } from "@/lib/constants";
 import RuleLabel from "@/components/ui/RuleLabel";
+import { RevealGroup, RevealItem } from "@/components/ui/Reveal";
 
 /**
- * Reviews are shown as visible content only — no aggregateRating markup.
+ * Reviews are shown as visible content only, no aggregateRating markup.
  * Google treats self-serving ratings on a business's own LocalBusiness
  * schema as ineligible for star results, so the markup buys nothing and
  * carries policy risk. The count and date are always stated together.
@@ -50,9 +51,10 @@ export default function ReviewWall({
           </a>
         </div>
 
-        <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <RevealGroup className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3" stagger={0.09}>
           {items.map((r) => (
-            <figure key={r.name} className="plate lift flex h-full flex-col p-6">
+            <RevealItem key={r.name} className="h-full">
+            <figure className="plate lift flex h-full flex-col p-6">
               <span className="flex" aria-hidden>
                 {Array.from({ length: 5 }).map((_, i) => (
                   <Star key={i} className="h-3.5 w-3.5 fill-star text-star" />
@@ -70,8 +72,9 @@ export default function ReviewWall({
                 </span>
               </figcaption>
             </figure>
+            </RevealItem>
           ))}
-        </div>
+        </RevealGroup>
 
         <p className="mt-8 font-mono text-[0.6875rem] uppercase tracking-[0.14em] text-muted">
           {RATING.fiveStar} of {RATING.count} Google reviews are five stars, as of{" "}

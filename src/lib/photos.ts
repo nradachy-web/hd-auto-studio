@@ -1,5 +1,5 @@
 /**
- * Photo registry — GENERATED from the shop's own photography.
+ * Photo registry, GENERATED from the shop's own photography.
  * Every file in /public/photos is a real HD Auto Studio job photo,
  * re-encoded to webp at 640 / 1024 / 1600 / 2200 widths.
  *

@@ -6,7 +6,7 @@ import { BRAND } from "@/lib/constants";
 
 /**
  * Mobile action bar. Justin takes texts as readily as calls, so both get
- * equal weight — a text is a lower-friction first contact for the under-40
+ * equal weight, a text is a lower-friction first contact for the under-40
  * half of this market, and it still lands as a lead.
  */
 export default function StickyCallBar() {

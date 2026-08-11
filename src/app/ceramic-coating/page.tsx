@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 const FAQ_COATING = [
   {
     q: "Does a ceramic coating fix scratches or swirl marks?",
-    a: "No — and this is the single most oversold thing in the industry. A coating preserves the paint exactly as it is on the day it goes on. If the paint has swirls, you're sealing swirls under a glossy layer. That's why every coating we do includes at least one stage of machine polishing first.",
+    a: "No, and this is the single most oversold thing in the industry. A coating preserves the paint exactly as it is on the day it goes on. If the paint has swirls, you're sealing swirls under a glossy layer. That's why every coating we do includes at least one stage of machine polishing first.",
   },
   {
     q: "How long does a ceramic coating take?",
@@ -35,7 +35,7 @@ const FAQ_COATING = [
   },
   {
     q: "What does a ceramic coating actually do?",
-    a: "Dirt, water, and grime release far more easily, so washing gets simpler and safer. Gloss and depth improve. UV, oxidation, acid rain, and paint chalking are what the System X warranty specifically covers. It does not stop rock chips — that's what paint protection film is for.",
+    a: "Dirt, water, and grime release far more easily, so washing gets simpler and safer. Gloss and depth improve. UV, oxidation, acid rain, and paint chalking are what the System X warranty specifically covers. It does not stop rock chips, that's what paint protection film is for.",
   },
   {
     q: "Is the annual inspection really required?",
@@ -43,11 +43,11 @@ const FAQ_COATING = [
   },
   {
     q: "Does the warranty transfer if I sell the car?",
-    a: "No. System X registers the warranty in the vehicle owner's name and it does not transfer. The coating itself obviously stays on the car, and Pro+ and Max G+ register to CARFAX — but the coverage doesn't follow the sale.",
+    a: "No. System X registers the warranty in the vehicle owner's name and it does not transfer. The coating itself obviously stays on the car, and Pro+ and Max G+ register to CARFAX, but the coverage doesn't follow the sale.",
   },
   {
     q: "Which surfaces get coated?",
-    a: "All painted exterior surfaces — body panels, bumpers, painted trim — plus exterior plastic trim, chrome, grilles, headlights, tail lights, and door jambs.",
+    a: "All painted exterior surfaces, body panels, bumpers, painted trim, plus exterior plastic trim, chrome, grilles, headlights, tail lights, and door jambs.",
   },
   {
     q: "How do I maintain it?",
@@ -77,7 +77,7 @@ export default function CeramicCoatingPage() {
             in Whitmore Lake, MI
           </>
         }
-        sub="Three System X tiers, from $900. Every one of them includes decontamination and at least one stage of machine polishing — because a coating preserves paint exactly as it finds it, and locking in swirl marks for six years is not protection."
+        sub="Three System X tiers, from $900. Every one of them includes decontamination and at least one stage of machine polishing, because a coating preserves paint exactly as it finds it, and locking in swirl marks for six years is not protection."
         photo="coating-bentayga-front"
         price="From $900 · includes one stage of correction"
       />
@@ -86,7 +86,7 @@ export default function CeramicCoatingPage() {
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <SectionHead
-              eyebrow="The honest version"
+              eyebrow="Read this first"
               title="A coating is only as good as what's under it."
             />
             <Prose className="mt-6">
@@ -98,7 +98,7 @@ export default function CeramicCoatingPage() {
               </p>
               <p>
                 What they don&apos;t do is repair. A coating is a clear layer over the
-                paint as it exists at that moment — so every job here starts with a
+                paint as it exists at that moment, so every job here starts with a
                 hand wash, chemical decontamination, clay bar, and at least one stage
                 of machine polishing. Heavier defects may warrant a second or third
                 stage, which we discuss during the inspection rather than discovering
@@ -126,7 +126,7 @@ export default function CeramicCoatingPage() {
                   {sysx.excludes.map((c) => (
                     <li key={c}>{c}</li>
                   ))}
-                  <li>Rock chips — that&apos;s paint protection film</li>
+                  <li>Rock chips, that&apos;s paint protection film</li>
                 </ul>
               </div>
             </div>
@@ -242,7 +242,7 @@ export default function CeramicCoatingPage() {
         items={reviewsFor("coating", 3)}
         eyebrow="Coating customers"
         title="Five vehicles, one customer"
-        intro="Repeat coating customers are the review we care about most — it means the finish held up."
+        intro="Repeat coating customers are the review we care about most, it means the finish held up."
       />
 
       <FAQ items={FAQ_COATING} title="Ceramic coating questions" />
@@ -250,7 +250,7 @@ export default function CeramicCoatingPage() {
       <CTABand
         eyebrow="Book an inspection"
         title="Bring the car by. Ten minutes decides the right tier."
-        body="Coating quotes start with a look at the paint — condition drives both the correction level and the price. There's no charge and no obligation attached to the inspection."
+        body="Coating quotes start with a look at the paint, condition drives both the correction level and the price. There's no charge and no obligation attached to the inspection."
       />
     </>
   );

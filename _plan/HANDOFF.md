@@ -29,7 +29,6 @@ DNS — see the table in README.md. The three launch gates below still apply.
 | `/residential-window-film/` | Home film | separate campaign, own budget |
 | `/commercial-window-film/` | Office/storefront film | separate campaign, own budget |
 | `/pricing/` | Cost intent across all services, anchored | tint/ppf/coating "cost" and "price" terms |
-| `/michigan-window-tint-law/` | The organic + AI-citation asset | low-bid informational group |
 | `/warranties/` | Trust differentiator | none |
 | `/gallery/` `/reviews/` `/about/` `/contact/` `/faq/` `/services/` `/areas/` | Trust and navigation | none |
 | `/quote/` → `/thank-you/` | Lead capture + conversion trigger | none (destination) |
@@ -42,10 +41,16 @@ DNS — see the table in README.md. The three launch gates below still apply.
    answers "how much is tint?" with a contact form. Google's own "people also
    search for" block on the money keyword is full of price intent that nobody
    local answers.
-2. **An accurate Michigan tint law page.** Nearly every article ranking for
-   "Michigan tint law" publishes a 35% front-window VLT minimum that does not
-   exist in MCL 257.709. Ours is written from the statute, MSP's FAQ, and the
-   Traffic Benchbook, with citations.
+2. **An interactive shade selector.** Drag through the LLumar lineup and the
+   glass darkens over a real job photo while Eastman's measured numbers (heat,
+   IR, glare) update beside it. The toy doubles as the spec sheet.
+
+NOTE 8/11: the Michigan tint law page and every on-site mention of tint law
+were REMOVED at Nick's direction (customers aren't there for it). The research
+and page content live in git history (commit ceecf67) if it's ever wanted as a
+blog post or a lead magnet. The legal question about front-window/windshield
+SKUs below still stands for the Ads build even though the site no longer
+discusses it.
 
 **Also worth knowing:**
 - Every photo on the site is a real HD Auto Studio job, pulled from the old

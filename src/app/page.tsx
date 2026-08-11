@@ -3,8 +3,9 @@ import type { Metadata } from "next";
 import { ArrowRight, MapPin } from "lucide-react";
 import HomeHero from "@/components/sections/HomeHero";
 import ServiceGrid from "@/components/sections/ServiceGrid";
-import LawPanel from "@/components/sections/LawPanel";
 import { ProofBar, WhyPanel, ProcessPanel } from "@/components/sections/Proof";
+import WorkTicker from "@/components/fx/WorkTicker";
+import ShadeSelector from "@/components/visualizer/ShadeSelector";
 import ReviewWall from "@/components/sections/ReviewWall";
 import Gallery from "@/components/sections/Gallery";
 import { WORK } from "@/lib/work";
@@ -25,9 +26,10 @@ export default function Home() {
     <>
       <HomeHero />
       <ProofBar />
+      <WorkTicker />
       <ServiceGrid />
 
-      {/* published pricing — the wedge nobody else in this market touches */}
+      {/* published pricing, the wedge nobody else in this market touches */}
       <section className="section bg-paper-2">
         <div className="container-site">
           <div className="grid gap-10 md:grid-cols-12 md:items-end">
@@ -61,7 +63,7 @@ export default function Home() {
         </div>
       </section>
 
-      <LawPanel />
+      <ShadeSelector />
       <WhyPanel />
 
       <Gallery
@@ -81,7 +83,7 @@ export default function Home() {
       <ReviewWall
         items={reviewsFor("home", 6)}
         title="Five stars, 103 times out of 105."
-        intro="Pulled verbatim from our Google Business Profile. The one four-star review is in there too — we're not going to pretend otherwise."
+        intro="Pulled verbatim from our Google Business Profile. The one four-star review is in there too, we're not going to pretend otherwise."
       />
 
       <ProcessPanel />
@@ -95,9 +97,9 @@ export default function Home() {
               Everything inside about fifteen miles of Whitmore Lake.
             </h2>
             <p className="mt-4 leading-relaxed text-muted">
-              We&apos;re a shop, not a van — so the question is how far you&apos;re
-              driving, not how far we are. Here&apos;s the honest answer, measured
-              from each town centre to our door.
+              We&apos;re a shop, not a van, so the question is how far you&apos;re
+              driving, not how far we are. Every distance below is measured
+              from that town centre to our door.
             </p>
           </div>
 
@@ -124,8 +126,8 @@ export default function Home() {
 
       <FAQ
         items={FAQ_GENERAL}
-        title="The questions we actually get asked"
-        intro={`Straight answers about timing, drop-off, warranties, and what we will and won't do. Anything not covered here — call or text ${BRAND.phoneDisplay}.`}
+        title="The questions we get asked most"
+        intro={`Straight answers about timing, drop-off, warranties, and what we will and won't do. Anything not covered here, call or text ${BRAND.phoneDisplay}.`}
       />
 
       <CTABand />

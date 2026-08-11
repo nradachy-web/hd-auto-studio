@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const FAQ_COM = [
   {
     q: "Do you work with businesses, schools, and government buildings?",
-    a: "Yes — offices, storefronts, schools, and government agencies are all part of the architectural side of the shop. Scope, glass type, and access determine scheduling; a lot of this work happens outside business hours.",
+    a: "Yes, offices, storefronts, schools, and government agencies are all part of the architectural side of the shop. Scope, glass type, and access determine scheduling; a lot of this work happens outside business hours.",
   },
   {
     q: "What problem does commercial film usually solve?",
@@ -29,7 +29,7 @@ const FAQ_COM = [
     a: "It can, deliberately. Solar Bronze 20 gives a warm copper exterior finish; Super Alloy reads as a clean mirrored surface during daylight; White Frost is a frosted decorative look for partitions and entries. Sample first, install second.",
   },
   {
-    q: "Can you do partial installs — just the west elevation?",
+    q: "Can you do partial installs, just the west elevation?",
     a: "Frequently. Sun problems are rarely evenly distributed. Filming only the affected elevation is often the sensible spend, though matching appearance across the façade is worth thinking about before you commit.",
   },
   {
@@ -60,7 +60,7 @@ export default function CommercialFilmPage() {
             for local businesses
           </>
         }
-        sub="Storefronts, offices, schools, and government buildings. Heat load, glare, daytime privacy, UV, and appearance — measured on site, quoted in writing, installed around your hours."
+        sub="Storefronts, offices, schools, and government buildings. Heat load, glare, daytime privacy, UV, and appearance, measured on site, quoted in writing, installed around your hours."
         photo="commercial-hemlock"
         ctaLabel="Request a site measure"
       />
@@ -80,7 +80,7 @@ export default function CommercialFilmPage() {
                 blocks up to 99% of UV while keeping the view from the inside intact.
               </p>
               <p>
-                Daytime privacy comes along with it — the mirrored outer layer stops
+                Daytime privacy comes along with it, the mirrored outer layer stops
                 passers-by seeing in without turning the office into a cave. For
                 conference rooms and entries where you want privacy but not darkness,
                 decorative frost is the usual answer.

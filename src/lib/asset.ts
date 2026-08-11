@@ -4,7 +4,7 @@
  * Production serves at the domain root (www.hdautodetailing.com), so BASE is
  * empty and everything passes through untouched. The GitHub Pages *project*
  * preview serves from a subpath (/hd-auto-studio), which Next's `basePath`
- * rewrites for <Link> and router navigation but NOT for raw asset URLs —
+ * rewrites for <Link> and router navigation but NOT for raw asset URLs,
  * <img src>, <Script src>, favicons. Those go through asset().
  *
  * Set NEXT_PUBLIC_BASE_PATH="/hd-auto-studio" for the preview build; unset it

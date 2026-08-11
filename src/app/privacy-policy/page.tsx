@@ -21,7 +21,7 @@ export default function PrivacyPage() {
           h: "Information we collect",
           p: [
             "When you submit a quote request we collect the details you provide: your name, phone number, email address, ZIP code, vehicle information, the services you're interested in, and any notes you add.",
-            "We also record basic marketing attribution data when it is present in the link you arrived from — for example a Google Ads click identifier or UTM parameters — so we can tell which advertising is working. This is standard practice and is not used to identify you personally.",
+            "We also record basic marketing attribution data when it is present in the link you arrived from, for example a Google Ads click identifier or UTM parameters, so we can tell which advertising is working. This is standard practice and is not used to identify you personally.",
           ],
         },
         {

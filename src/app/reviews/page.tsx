@@ -7,7 +7,7 @@ import CTABand from "@/components/sections/CTABand";
 import { BRAND, RATING, REVIEWS } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Customer Reviews — 5.0 Across 105 Google Reviews",
+  title: "Customer Reviews, 5.0 Across 105 Google Reviews",
   description:
     "5.0 from 105 Google reviews as of August 2026, and 98% recommend on Facebook from 41 reviews. Verbatim customer reviews of HD Auto Studio in Whitmore Lake, Michigan.",
   alternates: { canonical: "/reviews/" },

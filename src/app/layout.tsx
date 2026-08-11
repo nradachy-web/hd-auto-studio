@@ -7,6 +7,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import StickyCallBar from "@/components/layout/StickyCallBar";
 import CtaClickTracking from "@/components/tracking/CtaClickTracking";
+import StickyCTA from "@/components/fx/StickyCTA";
 import { asset, IS_PREVIEW } from "@/lib/asset";
 
 const display = Archivo({
@@ -52,7 +53,7 @@ export const metadata: Metadata = {
     description: SEO.home.description,
     images: ["/og-image.jpg"],
   },
-  // The subpath preview must never be indexed — canonicals already point at
+  // The subpath preview must never be indexed, canonicals already point at
   // the real domain, and an indexed preview would compete with it at launch.
   robots: IS_PREVIEW
     ? { index: false, follow: false, nocache: true }
@@ -68,7 +69,7 @@ export const viewport: Viewport = {
 
 /**
  * Organization + place data. AggregateRating is deliberately absent until
- * the real Google review count is verified — an invented rating is both a
+ * the real Google review count is verified, an invented rating is both a
  * structured-data violation and a trust problem.
  */
 const localBusinessSchema = {
@@ -163,6 +164,7 @@ export default function RootLayout({
         <main id="main">{children}</main>
         <Footer />
         <StickyCallBar />
+        <StickyCTA />
         {/* bottom bar clearance on mobile */}
         <div className="h-[58px] lg:hidden" aria-hidden />
         <CtaClickTracking />
@@ -181,7 +183,7 @@ export default function RootLayout({
           </>
         )}
 
-        {/* Modern Apex attribution rails — additive, never blocks the form */}
+        {/* Modern Apex attribution rails, additive, never blocks the form */}
         <Script src={asset("/apex-attribution.js")} strategy="afterInteractive" />
       </body>
     </html>

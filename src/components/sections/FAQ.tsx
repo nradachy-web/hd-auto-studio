@@ -11,7 +11,7 @@ export interface QA {
 }
 
 /**
- * Plain semantic Q&A. Deliberately NOT wrapped in FAQPage schema —
+ * Plain semantic Q&A. Deliberately NOT wrapped in FAQPage schema,
  * Google deprecated FAQ rich results in May 2026, so the markup earns
  * nothing. The visible content is what gets pulled into AI Overviews,
  * so each answer is written to stand on its own.

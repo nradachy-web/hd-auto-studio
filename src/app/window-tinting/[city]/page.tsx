@@ -1,19 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, Check, Navigation } from "lucide-react";
+import { Check, Navigation } from "lucide-react";
 import PageHero from "@/components/sections/PageHero";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { Section, SectionHead, Prose } from "@/components/ui/Section";
 import PriceEngine from "@/components/quote/PriceEngine";
 import { TintPriceTable } from "@/components/sections/PriceTables";
-import { LawTable } from "@/components/sections/LawPanel";
 import ReviewWall from "@/components/sections/ReviewWall";
 import FAQ from "@/components/sections/FAQ";
 import CTABand from "@/components/sections/CTABand";
 import ServiceSchema from "@/components/seo/ServiceSchema";
 import Photo from "@/components/ui/Photo";
-import { BRAND, CITIES, FAQ_TINT, SERVICES, TINT_LAW, reviewsFor } from "@/lib/constants";
+import { BRAND, CITIES, FAQ_TINT, SERVICES, reviewsFor } from "@/lib/constants";
 import type { PhotoId } from "@/lib/photos";
 
 export function generateStaticParams() {
@@ -29,13 +28,13 @@ export async function generateMetadata({
   const c = CITIES.find((x) => x.slug === city);
   if (!c) return {};
 
-  // Titles are deliberately varied rather than a [City] template —
+  // Titles are deliberately varied rather than a [City] template,
   // repeated boilerplate across sibling pages is exactly what Google's
   // title guidance warns about, and what makes a city layer look thin.
   const title =
     c.slug === "whitmore-lake"
-      ? "Window Tinting in Whitmore Lake, MI — Our Home Shop"
-      : `Window Tinting for ${c.name}, MI — ${c.minutes} Minutes via ${c.route
+      ? "Window Tinting in Whitmore Lake, MI, Our Home Shop"
+      : `Window Tinting for ${c.name}, MI, ${c.minutes} Minutes via ${c.route
           .split(" ")
           .slice(0, 2)
           .join(" ")}`;
@@ -122,10 +121,10 @@ export default async function CityPage({
 
             <ul className="mt-7 space-y-3">
               {[
-                "Published pricing by body type — no callback required",
+                "Published pricing by body type, no callback required",
                 "Indoor bay, controlled lighting and temperature",
                 "Wait in the lobby for shorter work, or use the secure key drop",
-                "Shop only, never mobile — that's why results repeat",
+                "Shop only, never mobile, that's why results repeat",
               ].map((p) => (
                 <li key={p} className="flex gap-3 text-[0.9375rem] leading-snug text-body">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-red" aria-hidden />
@@ -153,32 +152,7 @@ export default async function CityPage({
         </div>
       </Section>
 
-      <Section>
-        <div className="grid gap-10 md:grid-cols-12">
-          <div className="md:col-span-5">
-            <SectionHead
-              eyebrow="Michigan law"
-              title="What's legal, before you spend anything."
-              intro="Michigan sets no darkness limit behind the driver, and restricts the front glass by position rather than shade. Worth knowing before you pick a package."
-            />
-            <Link
-              href="/michigan-window-tint-law/"
-              className="btn btn-outline mt-7 inline-flex"
-            >
-              Read the full law
-              <ArrowRight className="h-4 w-4" aria-hidden />
-            </Link>
-          </div>
-          <div className="md:col-span-7">
-            <LawTable compact />
-            <p className="mt-5 font-mono text-[0.625rem] uppercase tracking-[0.14em] text-muted">
-              {TINT_LAW.statute} · verified {TINT_LAW.verifiedOn}
-            </p>
-          </div>
-        </div>
-      </Section>
-
-      {/* other services — this page is a destination, not a funnel */}
+      {/* other services, this page is a destination, not a funnel */}
       <Section tone="paper-2">
         <SectionHead
           eyebrow="Also for you"

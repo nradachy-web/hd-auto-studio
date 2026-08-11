@@ -31,7 +31,7 @@ export default function ThankYouPage() {
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-light-2">
               Your request landed in the shop inbox. During business hours you&apos;ll
-              usually hear back the same day — and it&apos;ll come from{" "}
+              usually hear back the same day, and it&apos;ll come from{" "}
               <span className="font-semibold text-white">{BRAND.phoneDisplay}</span>, so
               keep an eye out for that number.
             </p>

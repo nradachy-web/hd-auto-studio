@@ -7,6 +7,7 @@ import { Menu, X, Phone, ChevronDown, MapPin } from "lucide-react";
 import { BRAND, NAV_LINKS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import Wordmark from "./Wordmark";
+import ScrollProgress from "@/components/fx/ScrollProgress";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -35,7 +36,7 @@ export default function Navbar() {
 
   return (
     <>
-      {/* utility strip — local proof before anything else loads */}
+      {/* utility strip, local proof before anything else loads */}
       <div className="hidden bg-ink text-light-2 md:block">
         <div className="container-wide flex h-9 items-center justify-between font-mono text-[0.6875rem] uppercase tracking-[0.16em]">
           <span className="flex items-center gap-2">
@@ -62,6 +63,7 @@ export default function Navbar() {
             : "border-transparent bg-paper"
         )}
       >
+        <ScrollProgress />
         <div className="container-wide flex h-[68px] items-center justify-between gap-6 md:h-[76px]">
           <Link href="/" aria-label="HD Auto Studio home" className="shrink-0">
             <Wordmark size="md" />

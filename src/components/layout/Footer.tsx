@@ -16,7 +16,6 @@ const COMPANY = [
   { label: "About the shop", href: "/about/" },
   { label: "Our work", href: "/gallery/" },
   { label: "Pricing", href: "/pricing/" },
-  { label: "Michigan tint law", href: "/michigan-window-tint-law/" },
   { label: "FAQ", href: "/faq/" },
   { label: "Contact", href: "/contact/" },
 ];
@@ -30,7 +29,7 @@ export default function Footer() {
             <Wordmark size="lg" tone="light" />
             <p className="mt-6 max-w-xs text-[0.9375rem] leading-relaxed text-light-2">
               Window tint, paint protection film, ceramic coatings, correction, and
-              detailing — installed in-house in Whitmore Lake since {BRAND.founded}.
+              detailing, installed in-house in Whitmore Lake since {BRAND.founded}.
             </p>
 
             <div className="mt-7 space-y-3 text-[0.9375rem]">
@@ -108,10 +107,10 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/michigan-window-tint-law/"
+                  href="/llumar-window-film/"
                   className="text-light-2 transition-colors hover:text-red"
                 >
-                  Michigan Tint Law
+                  LLumar ATC vs CTX
                 </Link>
               </li>
               <li>

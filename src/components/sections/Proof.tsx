@@ -1,27 +1,31 @@
 import { BRAND, DIFFERENTIATORS, PROCESS_STEPS, RATING } from "@/lib/constants";
 import RuleLabel from "@/components/ui/RuleLabel";
 import Photo from "@/components/ui/Photo";
+import CountUp from "@/components/fx/CountUp";
+import { RevealGroup, RevealItem } from "@/components/ui/Reveal";
 
-/** Thin strip of hard numbers, directly under the hero. */
+/** Thin strip of hard numbers, directly under the hero, counting up as it enters. */
 export function ProofBar() {
   const stats = [
-    { n: `${RATING.value.toFixed(1)}`, l: `Google rating · ${RATING.count} reviews` },
-    { n: `${new Date().getFullYear() - BRAND.founded}+`, l: "Years in Whitmore Lake" },
-    { n: "3", l: "Named brands: LLumar, GeoShield, System X" },
-    { n: "0", l: "Prices hidden behind a phone call" },
+    { to: RATING.value, decimals: 1, suffix: "", l: `Google rating · ${RATING.count} reviews` },
+    { to: new Date().getFullYear() - BRAND.founded, decimals: 0, suffix: "+", l: "Years in Whitmore Lake" },
+    { to: 105, decimals: 0, suffix: "", l: "Reviews. 103 of them five stars" },
+    { to: 0, decimals: 0, suffix: "", l: "Prices hidden behind a phone call" },
   ];
   return (
-    <section className="border-b border-line bg-paper-2">
-      <div className="container-wide grid grid-cols-2 gap-px bg-line md:grid-cols-4">
+    <section id="after-hero" className="scroll-mt-24 border-b border-line bg-paper-2">
+      <RevealGroup className="container-wide grid grid-cols-2 gap-px bg-line md:grid-cols-4" stagger={0.1}>
         {stats.map((s) => (
-          <div key={s.l} className="bg-paper-2 px-2 py-7 text-center md:py-9">
-            <p className="price text-[2.5rem] leading-none md:text-[3rem]">{s.n}</p>
+          <RevealItem key={s.l} className="bg-paper-2 px-2 py-7 text-center md:py-9" y={14}>
+            <p className="price text-[2.5rem] leading-none md:text-[3rem]">
+              <CountUp to={s.to} decimals={s.decimals} suffix={s.suffix} />
+            </p>
             <p className="mx-auto mt-2 max-w-[26ch] font-mono text-[0.625rem] uppercase leading-relaxed tracking-[0.12em] text-muted">
               {s.l}
             </p>
-          </div>
+          </RevealItem>
         ))}
-      </div>
+      </RevealGroup>
     </section>
   );
 }

@@ -6,7 +6,7 @@ import { ProcessPanel } from "@/components/sections/Proof";
 import CTABand from "@/components/sections/CTABand";
 
 export const metadata: Metadata = {
-  title: "Services — Tint, PPF, Ceramic Coating, Correction & Detailing",
+  title: "Services, Tint, PPF, Ceramic Coating, Correction & Detailing",
   description:
     "Everything HD Auto Studio does in Whitmore Lake, MI: LLumar window tint, GeoShield paint protection film, System X ceramic coatings, paint correction, detailing, and architectural window film.",
   alternates: { canonical: "/services/" },
@@ -26,7 +26,7 @@ export default function ServicesPage() {
             one controlled shop
           </>
         }
-        sub="Film, coatings, correction, and detailing — all performed in-house at 10170 Industrial Drive. Every one of them has a published starting price on this site."
+        sub="Film, coatings, correction, and detailing, all performed in-house at 10170 Industrial Drive. Every one of them has a published starting price on this site."
         photo="tint-silverado-blue"
         compact
       />

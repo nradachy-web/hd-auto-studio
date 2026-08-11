@@ -63,7 +63,7 @@ export default function PriceEngine({
         </div>
         {!compact && (
           <p className="max-w-xs text-sm leading-relaxed text-muted">
-            Real numbers from our published rate sheet — not a callback promise.
+            Real numbers from our published rate sheet, not a callback promise.
           </p>
         )}
       </div>
@@ -191,6 +191,17 @@ export default function PriceEngine({
                   </a>
                 </div>
 
+                {/* proof at the moment of decision */}
+                <figure className="mt-5 border-l-2 border-red bg-paper-2 px-4 py-3">
+                  <blockquote className="text-[0.875rem] italic leading-relaxed text-body">
+                    &ldquo;No bubbles, no fading, great lines, and great
+                    communication.&rdquo;
+                  </blockquote>
+                  <figcaption className="mt-1 font-mono text-[0.625rem] uppercase tracking-[0.14em] text-muted">
+                    Brevity Jones · 5-star Google review
+                  </figcaption>
+                </figure>
+
                 <p className="mt-5 flex items-start gap-2 text-[0.8125rem] leading-relaxed text-muted">
                   <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-muted" aria-hidden />
                   {TINT_NOTES[0]} {TINT_NOTES[3]}
@@ -204,7 +215,7 @@ export default function PriceEngine({
       {!ready && !compact && (
         <p className="mt-6 border-t border-line pt-5 text-[0.8125rem] leading-relaxed text-muted">
           Pricing covers cars, trucks, SUVs, and minivans. Classic vehicles and
-          existing-tint removal are quoted individually — {" "}
+          existing-tint removal are quoted individually, {" "}
           <a href={`tel:${BRAND.phoneTel}`} className="link-underline">
             call or text {BRAND.phoneDisplay}
           </a>

@@ -11,7 +11,6 @@ const STATIC: { path: string; priority: number; freq: MetadataRoute.Sitemap[numb
   { path: "/ceramic-coating/", priority: 0.9, freq: "monthly" },
   { path: "/paint-correction/", priority: 0.85, freq: "monthly" },
   { path: "/auto-detailing/", priority: 0.85, freq: "monthly" },
-  { path: "/michigan-window-tint-law/", priority: 0.9, freq: "yearly" },
   { path: "/llumar-window-film/", priority: 0.8, freq: "yearly" },
   { path: "/pricing/", priority: 0.9, freq: "monthly" },
   { path: "/warranties/", priority: 0.7, freq: "yearly" },

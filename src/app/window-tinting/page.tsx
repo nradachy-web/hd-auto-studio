@@ -3,23 +3,22 @@ import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import PageHero from "@/components/sections/PageHero";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
-import { Section, SectionHead, Prose } from "@/components/ui/Section";
+import { Section, SectionHead } from "@/components/ui/Section";
 import PriceEngine from "@/components/quote/PriceEngine";
 import { TintPriceTable } from "@/components/sections/PriceTables";
-import { LawTable } from "@/components/sections/LawPanel";
 import Gallery from "@/components/sections/Gallery";
 import { WORK } from "@/lib/work";
 import ReviewWall from "@/components/sections/ReviewWall";
 import FAQ from "@/components/sections/FAQ";
 import CTABand from "@/components/sections/CTABand";
 import ServiceSchema from "@/components/seo/ServiceSchema";
+import ShadeSelector from "@/components/visualizer/ShadeSelector";
 import {
   BRAND,
   CITIES,
   FAQ_TINT,
   SEO,
   TINT_FILMS,
-  TINT_LAW,
   reviewsFor,
 } from "@/lib/constants";
 import { money } from "@/lib/utils";
@@ -50,7 +49,7 @@ export default function WindowTintingPage() {
             Whitmore Lake, MI
           </>
         }
-        sub="Computer-cut LLumar film, installed in a lit indoor bay by the person who owns the shop. Dyed film starts at $125 for the front two windows; full vehicles are priced by body type on this page — no form, no callback."
+        sub="Computer-cut LLumar film, installed in a lit indoor bay by the person who owns the shop. Dyed film starts at $125 for the front two windows, and full vehicles are priced by body type right on this page."
         photo="tint-trans-am"
         ctaLabel="Price my vehicle"
       />
@@ -62,12 +61,12 @@ export default function WindowTintingPage() {
             <SectionHead
               eyebrow="Start here"
               title="Your car, your number, right now."
-              intro="Pick the vehicle and we'll price it from the same rate sheet we quote over the phone. Michigan has no darkness limit behind the driver, so the only real decisions are film type and how dark you want to go."
+              intro="Pick the vehicle and we'll price it from the same rate sheet we quote over the phone. The two decisions left are film and shade, and the preview further down helps with both."
             />
             <ul className="mt-7 space-y-3">
               {[
                 "Same-day and next-day openings are common for front-window work",
-                "Front windows are usually under an hour — wait in the lobby",
+                "Front windows are usually under an hour, wait in the lobby",
                 "Secure key drop and rear parking for after-hours drop-off",
                 "Lifetime limited manufacturer warranty on LLumar film*",
               ].map((p) => (
@@ -95,7 +94,7 @@ export default function WindowTintingPage() {
               <p>
                 Both are LLumar, both are color-stable, both block more than 99% of
                 UV. Ceramic costs more because it rejects far more of the heat you
-                actually feel — and it does it without a mirrored look or signal
+                actually feel, and it does it without a mirrored look or signal
                 interference.
               </p>
               <Link href="/llumar-window-film/" className="btn btn-outline mt-5 inline-flex">
@@ -141,6 +140,8 @@ export default function WindowTintingPage() {
         </div>
       </Section>
 
+      <ShadeSelector />
+
       {/* full price table */}
       <Section tone="paper-2" id="pricing">
         <SectionHead
@@ -151,47 +152,6 @@ export default function WindowTintingPage() {
         />
         <div className="mt-10">
           <TintPriceTable />
-        </div>
-      </Section>
-
-      {/* michigan law */}
-      <Section>
-        <div className="grid gap-10 md:grid-cols-12">
-          <div className="md:col-span-5">
-            <SectionHead
-              eyebrow="Before you decide"
-              title="What Michigan actually allows."
-            />
-            <Prose className="mt-6">
-              <p>
-                {TINT_LAW.headline} Behind the driver there is no limit at all — 5%
-                limo is legal in Michigan. The front glass is restricted by position:
-                film is permitted along the top edge only, and the statute names both
-                reflective and non-reflective film, so shade doesn&apos;t change the
-                answer.
-              </p>
-              <p>
-                There are two lawful routes to more than that strip: a signed letter
-                from a physician or optometrist under {TINT_LAW.statute}(3)(e), or a
-                vehicle registered outside Michigan, which the statute exempts
-                entirely. We&apos;ll walk you through both honestly rather than
-                pretend the rule doesn&apos;t exist.
-              </p>
-            </Prose>
-            <Link
-              href="/michigan-window-tint-law/"
-              className="btn btn-ink mt-7 inline-flex"
-            >
-              The whole law, in plain English
-              <ArrowRight className="h-4 w-4" aria-hidden />
-            </Link>
-          </div>
-          <div className="md:col-span-7">
-            <LawTable />
-            <p className="mt-5 font-mono text-[0.625rem] uppercase leading-relaxed tracking-[0.14em] text-muted">
-              {TINT_LAW.statute} · verified {TINT_LAW.verifiedOn} · not legal advice
-            </p>
-          </div>
         </div>
       </Section>
 
@@ -213,7 +173,7 @@ export default function WindowTintingPage() {
       <FAQ
         items={FAQ_TINT}
         title="Window tint questions"
-        intro={`Anything else, call or text ${BRAND.phoneDisplay} — you'll get Justin, not a call center.`}
+        intro={`Anything else, call or text ${BRAND.phoneDisplay}, you'll get Justin, not a call center.`}
       />
 
       {/* areas */}
@@ -235,13 +195,13 @@ export default function WindowTintingPage() {
         </div>
         <p className="mt-6 text-[0.8125rem] text-muted">
           * LLumar films carry a manufacturer&apos;s lifetime limited warranty.
-          Certain restrictions apply — see dealer for warranty details.
+          Certain restrictions apply, see dealer for warranty details.
         </p>
       </Section>
 
       <CTABand
         title="Tell us the vehicle. We'll tell you the number."
-        body="Most tint jobs are quoted in one message. Send the year, make, and model — or just a photo of the car — and we'll come back with the exact price and the next opening."
+        body="Most tint jobs are quoted in one message. Send the year, make, and model, or just a photo of the car, and we'll come back with the exact price and the next opening."
       />
     </>
   );

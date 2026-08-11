@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 /**
- * The signature motif: wide-tracked caps bracketed by two red rules —
+ * The signature motif: wide-tracked caps bracketed by two red rules,
  * lifted directly from the HD Auto Studio wordmark. Used as the eyebrow
  * on every major section so the whole site reads as one lockup.
  */

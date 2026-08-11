@@ -10,6 +10,7 @@ import ReviewWall from "@/components/sections/ReviewWall";
 import FAQ from "@/components/sections/FAQ";
 import CTABand from "@/components/sections/CTABand";
 import ServiceSchema from "@/components/seo/ServiceSchema";
+import ShadeSelector from "@/components/visualizer/ShadeSelector";
 import Gallery from "@/components/sections/Gallery";
 import { WORK } from "@/lib/work";
 import {
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
 const FAQ_CERAMIC = [
   {
     q: "Is ceramic window tint worth the extra money?",
-    a: "If the car sits outside or you drive west in the afternoon, yes. LLumar CTX rejects up to 58% of total solar energy and up to 50% of infrared, against 44% and 22% for dyed ATC at the same darkness. On a full vehicle the upgrade runs about $125 to $175 depending on body type — roughly the price of two tanks of gas for the life of the car.",
+    a: "If the car sits outside or you drive west in the afternoon, yes. LLumar CTX rejects up to 58% of total solar energy and up to 50% of infrared, against 44% and 22% for dyed ATC at the same darkness. On a full vehicle the upgrade runs about $125 to $175 depending on body type, roughly two tanks of gas for the life of the car.",
   },
   {
     q: "Will ceramic tint interfere with my phone, GPS, or keyless entry?",
@@ -39,15 +40,15 @@ const FAQ_CERAMIC = [
   },
   {
     q: "Does ceramic tint look different from dyed?",
-    a: "From outside, barely — CTX is a color-stable charcoal with no mirrored finish, same as ATC. The difference shows up on your skin, not in the mirror. Sit in a coated car at 3pm in July and you'll feel it immediately.",
+    a: "From outside, barely. CTX is a color-stable charcoal with no mirrored finish, same as ATC. The difference shows up on your skin, not in the mirror. Sit in a coated car at 3pm in July and you'll feel it immediately.",
   },
   {
-    q: "How dark can I go with ceramic tint in Michigan?",
-    a: "Behind the driver, as dark as you want — Michigan sets no VLT limit on rear side windows or the rear windshield. CTX goes down to 5%. The front side windows are limited by position rather than darkness: film is only permitted along the top edge.",
+    q: "How dark can I go with ceramic tint?",
+    a: "CTX runs from a light 50 shade all the way down to a 5% limo. Most daily drivers land at 35 for a factory look or 15 for a noticeably darker one. Stop by and we'll hold shade cards against your glass before you commit to anything.",
   },
   {
     q: "What VLT should I pick?",
-    a: "Most drivers land at CTX 35 (37% measured VLT) for a factory look or CTX 15 (20%) for a noticeably darker one. Heat rejection barely changes across the range — CTX 50 still rejects 43% of solar energy versus 58% at CTX 05 — so pick the look you want and let the ceramic do the heat work.",
+    a: "Most drivers land at CTX 35 (37% measured VLT) for a factory look or CTX 15 (20%) for a noticeably darker one. Heat rejection barely changes across the range. CTX 50 still rejects 43% of solar energy versus 58% at CTX 05, so pick the look you want and let the ceramic do the heat work.",
   },
 ];
 
@@ -125,7 +126,7 @@ export default function CeramicWindowTintPage() {
               <p>
                 Dyed film cuts glare and blocks UV, and it does that well. What it
                 doesn&apos;t do is stop the infrared energy that turns a parked car
-                into an oven — that&apos;s the number that separates the two films.
+                into an oven, that&apos;s the number that separates the two films.
               </p>
               <p>
                 At the same visible darkness, CTX rejects roughly twice the infrared
@@ -138,8 +139,8 @@ export default function CeramicWindowTintPage() {
               {[
                 "Up to 58% total solar energy rejection",
                 "Up to 50% infrared rejection",
-                "More than 99% UV blocked (300–380nm)",
-                "No metal layer — no GPS, phone, or keyless interference",
+                "More than 99% UV blocked (300-380nm)",
+                "No metal layer, no GPS, phone, or keyless interference",
                 "Color-stable charcoal, no mirrored finish",
                 "Manufacturer's lifetime limited warranty*",
               ].map((p) => (
@@ -161,7 +162,7 @@ export default function CeramicWindowTintPage() {
           align="split"
           eyebrow="The numbers"
           title="LLumar CTX, shade by shade."
-          intro="Published performance data from Eastman — the manufacturer — rather than our own adjectives. Pick the visible light level you want and read across."
+          intro="Published performance data from Eastman, the manufacturer, rather than our own adjectives. Pick the visible light level you want and read across."
         />
         <div className="mt-10">
           <SpecTable rows={CTX_SPECS} accent />
@@ -169,7 +170,7 @@ export default function CeramicWindowTintPage() {
 
         <h3 className="display-sm mt-14">And the dyed film, for comparison</h3>
         <p className="mt-2 max-w-2xl text-[0.9375rem] leading-relaxed text-muted">
-          LLumar ATC at the same shades. Note the infrared column — that&apos;s the
+          LLumar ATC at the same shades. Note the infrared column, that&apos;s the
           entire argument for ceramic in one row.
         </p>
         <div className="mt-6">
@@ -186,12 +187,14 @@ export default function CeramicWindowTintPage() {
         </Link>
       </Section>
 
+      <ShadeSelector defaultFilm="ctx" />
+
       <Section tone="paper-2">
         <SectionHead
           align="split"
           eyebrow="Ceramic pricing"
           title="What ceramic costs on your vehicle."
-          intro="Ceramic is the right column. It runs $125–$175 above dyed on a full vehicle, and $50 on the front two windows."
+          intro="Ceramic is the right column. It runs $125-$175 above dyed on a full vehicle, and $50 on the front two windows."
         />
         <div className="mt-10">
           <TintPriceTable />

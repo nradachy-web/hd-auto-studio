@@ -15,7 +15,7 @@ export default function TermsPage() {
       crumb="/terms/"
       title="Terms & Conditions"
       updated="August 2026"
-      intro={`These terms cover the use of this website and the quotes it produces. They don't replace the paperwork you sign at the shop — where the two differ, the paperwork governs.`}
+      intro={`These terms cover the use of this website and the quotes it produces. They don't replace the paperwork you sign at the shop, where the two differ, the paperwork governs.`}
       blocks={[
         {
           h: "Pricing and quotes",
@@ -27,7 +27,7 @@ export default function TermsPage() {
         {
           h: "Appointments",
           p: [
-            "All services are performed by appointment. If your vehicle has conditions that require additional time — heavy pet hair, severe staining, mold, biohazard, or heavy construction contamination — tell us before booking. Appointments may be rescheduled on arrival if those conditions were not disclosed.",
+            "All services are performed by appointment. If your vehicle has conditions that require additional time, heavy pet hair, severe staining, mold, biohazard, or heavy construction contamination, tell us before booking. Appointments may be rescheduled on arrival if those conditions were not disclosed.",
             "Additional services are never performed without your approval. If we find something worth addressing, we contact you first.",
           ],
         },
@@ -36,12 +36,6 @@ export default function TermsPage() {
           p: [
             "Manufacturer warranties on window film, paint protection film, and ceramic coatings are provided and administered by the respective manufacturers, subject to their terms, registration requirements, and maintenance conditions. Summaries on this site are provided for convenience; the certificate and manufacturer terms you receive govern.",
             "Some coverage requires registration within a set period and periodic paid inspections. Failing to meet those requirements can void the warranty. We explain the requirements at pickup.",
-          ],
-        },
-        {
-          h: "Legal compliance",
-          p: [
-            "Michigan law restricts where window film may be applied on a motor vehicle (MCL 257.709). Information on this site about that law is provided for general education, is accurate to the best of our knowledge as of the date shown, and is not legal advice. You are responsible for the configuration of your own vehicle.",
           ],
         },
         {
@@ -55,7 +49,7 @@ export default function TermsPage() {
         {
           h: "Site content",
           p: [
-            "Photographs on this site are of work performed at our shop. Product names, logos, and trademarks referenced — including LLumar, CTX, GeoShield, and System X — are the property of their respective owners and are used to identify the products we install.",
+            "Photographs on this site are of work performed at our shop. Product names, logos, and trademarks referenced, including LLumar, CTX, GeoShield, and System X, are the property of their respective owners and are used to identify the products we install.",
             "We try to keep everything on this site accurate and current, but we make no warranty that it is error-free.",
           ],
         },

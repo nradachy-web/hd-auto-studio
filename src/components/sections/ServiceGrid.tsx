@@ -4,12 +4,13 @@ import { SERVICES } from "@/lib/constants";
 import Photo from "@/components/ui/Photo";
 import RuleLabel from "@/components/ui/RuleLabel";
 import { money } from "@/lib/utils";
+import { RevealGroup, RevealItem } from "@/components/ui/Reveal";
 import type { PhotoId } from "@/lib/photos";
 
 export default function ServiceGrid({
   title = "Six services. One shop. Every price published.",
   eyebrow = "What we do",
-  intro = "Tint, film, coatings, correction, and detailing all happen in-house at 10170 Industrial Drive — in a lit, temperature-controlled bay rather than a driveway. That's the whole reason the results are repeatable.",
+  intro = "Tint, film, coatings, correction, and detailing all happen in-house at 10170 Industrial Drive, in a lit, temperature-controlled bay rather than a driveway. That's the whole reason the results are repeatable.",
 }: {
   title?: string;
   eyebrow?: string;
@@ -26,9 +27,10 @@ export default function ServiceGrid({
           <p className="leading-relaxed text-muted md:col-span-5">{intro}</p>
         </div>
 
-        <div className="mt-12 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+        <RevealGroup className="mt-12 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3" stagger={0.07}>
           {SERVICES.map((s) => (
-            <Link key={s.id} href={s.href} className="group block">
+            <RevealItem key={s.id}>
+            <Link href={s.href} className="group block">
               <div className="relative aspect-[4/3] overflow-hidden bg-graphite">
                 <Photo
                   id={s.photo as PhotoId}
@@ -59,8 +61,9 @@ export default function ServiceGrid({
                 </p>
               </div>
             </Link>
+            </RevealItem>
           ))}
-        </div>
+        </RevealGroup>
       </div>
     </section>
   );

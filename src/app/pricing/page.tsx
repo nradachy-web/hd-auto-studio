@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import PageHero from "@/components/sections/PageHero";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { Section, SectionHead } from "@/components/ui/Section";
@@ -42,7 +41,7 @@ export default function PricingPage() {
             All of it.
           </>
         }
-        sub="No packages named after precious metals, no 'call for pricing', no form standing between you and a number. These are the same figures we quote on the phone — final pricing is confirmed against your specific vehicle before anything is scheduled."
+        sub="No packages named after precious metals, no 'call for pricing', no form standing between you and a number. These are the same figures we quote on the phone. Final pricing is confirmed against your specific vehicle before anything is scheduled."
         photo="tint-durango-srt"
         compact
       />
@@ -66,7 +65,7 @@ export default function PricingPage() {
           align="split"
           eyebrow="Window tint"
           title="Window tint pricing"
-          intro="Full-vehicle pricing covers all side and back windows in the film you choose. Front two windows and the full windshield are priced separately and are subject to Michigan's front-glass rule."
+          intro="Full-vehicle pricing covers all side and back windows in the film you choose. Front two windows and the full windshield are priced separately."
         />
         <div className="mt-10 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
@@ -78,17 +77,6 @@ export default function PricingPage() {
                   {n}
                 </li>
               ))}
-              <li className="flex gap-3 text-[0.875rem] leading-relaxed text-muted">
-                <span className="mt-2 h-px w-3 shrink-0 bg-red" aria-hidden />
-                <span>
-                  Michigan permits film on the front side windows and windshield only
-                  along the top edge. Read{" "}
-                  <Link href="/michigan-window-tint-law/" className="link-underline">
-                    the law
-                  </Link>{" "}
-                  before choosing a front-window package.
-                </span>
-              </li>
             </ul>
           </div>
           <div className="lg:col-span-5">
@@ -126,7 +114,7 @@ export default function PricingPage() {
           align="split"
           eyebrow="Paint correction"
           title="Paint correction pricing"
-          intro="Which level a car needs comes out of the inspection — paint thickness and defect severity vary enormously between two of the same model."
+          intro="Which level a car needs comes out of the inspection, paint thickness and defect severity vary enormously between two of the same model."
         />
         <div className="mt-10">
           <CorrectionTiers />
@@ -138,7 +126,7 @@ export default function PricingPage() {
           align="split"
           eyebrow="Detailing"
           title="Detailing pricing"
-          intro="Starting prices for vehicles in average condition. Heavy pet hair, severe staining, mold, or construction grime need a conversation first — those aren't standard slots."
+          intro="Starting prices for vehicles in average condition. Heavy pet hair, severe staining, mold, or construction grime need a conversation first, those aren't standard slots."
         />
         <div className="mt-10">
           <DetailSizeTable />
@@ -147,8 +135,8 @@ export default function PricingPage() {
 
       <CTABand
         eyebrow="Confirm your number"
-        title="Prices are honest. Quotes are exact."
-        body="Send the year, make, model, and what you want done. You'll get the confirmed price and the next available slot — usually the same day during shop hours."
+        title="The prices are real. The quote makes them exact."
+        body="Send the year, make, model, and what you want done. You'll get the confirmed price and the next available slot, usually the same day during shop hours."
       />
     </>
   );

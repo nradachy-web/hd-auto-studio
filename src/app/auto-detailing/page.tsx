@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const FAQ_DETAIL = [
   {
     q: "How long does a detail take?",
-    a: "Most interior details run 3–6 hours. Interior and exterior together is usually 5–7. Vehicles with heavy contamination or special conditions take longer, and we'll tell you that before you book rather than at 4pm.",
+    a: "Most interior details run 3-6 hours. Interior and exterior together is usually 5-7. Vehicles with heavy contamination or special conditions take longer, and we'll tell you that before you book rather than at 4pm.",
   },
   {
     q: "Why is pricing listed as 'starting at'?",
@@ -31,7 +31,7 @@ const FAQ_DETAIL = [
   },
   {
     q: "Can every stain, odor, or bit of pet hair be removed?",
-    a: "We achieve significant improvement in most cases, but no — not everything comes out. Results depend on material, severity, and how long it's been there. We'd rather set that expectation up front than oversell it.",
+    a: "We achieve significant improvement in most cases, but no, not everything comes out. Results depend on material, severity, and how long it's been there. We'd rather set that expectation up front than oversell it.",
   },
   {
     q: "Will you perform extra services without asking?",
@@ -93,7 +93,7 @@ export default function DetailingPage() {
           align="split"
           eyebrow="By vehicle size"
           title="Starting prices, printed."
-          intro="Larger vehicles take longer, so they cost more. That's the whole formula — no packages named after precious metals."
+          intro="Larger vehicles take longer, so they cost more. That's the whole formula, no packages named after precious metals."
         />
         <div className="mt-10">
           <DetailSizeTable />
@@ -110,7 +110,7 @@ export default function DetailingPage() {
             <Prose className="mt-6">
               <p>
                 We&apos;re equipped for nearly anything and happy to take on the ugly
-                jobs — but standard scheduling times and prices don&apos;t reflect
+                jobs, but standard scheduling times and prices don&apos;t reflect
                 extreme conditions. If your vehicle is on this list, let us know before
                 booking so we can set aside the right amount of time.
               </p>

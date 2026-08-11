@@ -10,7 +10,7 @@ export interface Work {
 
 /**
  * Every vehicle below was finished at 10170 Industrial Drive. Captions
- * are set like exhibition placards — vehicle, service, product — because
+ * are set like exhibition placards, vehicle, service, product, because
  * the specificity is the proof.
  */
 export const WORK: Work[] = [

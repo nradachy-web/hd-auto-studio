@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 /* ============================================================
-   HD AUTO STUDIO — "Studio Wall" design system
+   HD AUTO STUDIO, "Studio Wall" design system
 
    Derived from the shop's own mark: a heavy grotesk wordmark
    bracketed by two red rules. That bracket is the signature
    motif of the whole site (see .rule-label).
 
    The site alternates two surfaces:
-     PAPER  — warm gallery white, where information lives
-     WALL   — near-black photographic bands, where the work lives
+     PAPER  = warm gallery white, where information lives
+     WALL   = near-black photographic bands, where the work lives
    ============================================================ */
 
 @theme {
@@ -33,7 +33,7 @@
   --color-light-2: #bdbab4;
   --color-dim: #86837d;
 
-  /* brand red — sampled from the HD Auto Studio mark */
+  /* brand red, sampled from the HD Auto Studio mark */
   --color-red: #e01b22;
   --color-red-bright: #ff2b31;
   --color-red-deep: #99080d;
@@ -151,7 +151,7 @@ img {
 }
 
 /* ---------- SIGNATURE: the red rule bracket ---------- */
-/* Two hairline red rules bracketing wide-tracked caps — lifted
+/* Two hairline red rules bracketing wide-tracked caps, lifted
    straight off the shop's logo lockup. Used for every eyebrow. */
 .rule-label {
   display: inline-flex;
@@ -247,7 +247,7 @@ img {
   box-shadow: var(--shadow-plate);
 }
 
-/* A paper plate sitting inside a dark band keeps paper type colors —
+/* A paper plate sitting inside a dark band keeps paper type colors,
    without this, .on-wall's heading rule bleaches headings inside the
    hero's price card to near-white on white. */
 .on-wall .plate,
@@ -565,6 +565,73 @@ select.field:disabled {
 }
 .no-bar::-webkit-scrollbar {
   display: none;
+}
+
+/* ---------- shade selector range ---------- */
+.shade-range {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 22px;
+  background: transparent;
+  cursor: pointer;
+}
+.shade-range::-webkit-slider-runnable-track {
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-red) 0%, var(--color-slate) 100%);
+}
+.shade-range::-moz-range-track {
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-red) 0%, var(--color-slate) 100%);
+}
+.shade-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -8.5px;
+  height: 20px;
+  width: 10px;
+  border-radius: 2px;
+  background: var(--color-red);
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  transition: transform 0.15s var(--ease-out);
+}
+.shade-range::-moz-range-thumb {
+  height: 20px;
+  width: 10px;
+  border-radius: 2px;
+  background: var(--color-red);
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+.shade-range:active::-webkit-slider-thumb {
+  transform: scaleY(1.2);
+}
+
+/* ---------- work ticker ---------- */
+.ticker {
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+}
+.ticker-track {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 2.5rem;
+  padding-right: 2.5rem;
+  white-space: nowrap;
+  animation: ticker-scroll 46s linear infinite;
+}
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+@keyframes ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

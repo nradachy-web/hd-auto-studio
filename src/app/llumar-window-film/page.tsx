@@ -12,14 +12,14 @@ import { ATC_SPECS, CTX_SPECS, FILM_SPEC_FOOTNOTE, WARRANTIES } from "@/lib/cons
 export const metadata: Metadata = {
   title: "LLumar ATC vs CTX Window Film, Compared Side by Side",
   description:
-    "The published Eastman performance data for both LLumar automotive films we install: visible light, total solar energy rejection, infrared rejection, UV and glare — shade by shade.",
+    "The published Eastman performance data for both LLumar automotive films we install: visible light, total solar energy rejection, infrared rejection, UV and glare, shade by shade.",
   alternates: { canonical: "/llumar-window-film/" },
 };
 
 const FAQ_FILM = [
   {
     q: "Does the shade number equal the tint percentage?",
-    a: "Not exactly, and this trips people up. LLumar names shades on a nominal scale, but measured VLT differs — ATC 15 measures 18% VLT, ATC 20 measures 25%, CTX 15 measures 20%. When we quote a shade we're talking about the product name; the measured number is in the tables on this page.",
+    a: "Not exactly, and this trips people up. LLumar names shades on a nominal scale, but measured VLT differs, ATC 15 measures 18% VLT, ATC 20 measures 25%, CTX 15 measures 20%. When we quote a shade we're talking about the product name; the measured number is in the tables on this page.",
   },
   {
     q: "Which film do most people pick?",
@@ -31,7 +31,7 @@ const FAQ_FILM = [
   },
   {
     q: "Do you install FormulaOne?",
-    a: "No. FormulaOne is LLumar's SelectPro-exclusive line. We install ATC and CTX and we're not going to imply otherwise — if a shop quotes you FormulaOne, ask to see their SelectPro accreditation.",
+    a: "No. FormulaOne is LLumar's SelectPro-exclusive line. We install ATC and CTX and we're not going to imply otherwise, if a shop quotes you FormulaOne, ask to see their SelectPro accreditation.",
   },
 ];
 
@@ -89,7 +89,7 @@ export default function LlumarPage() {
             side by side
           </>
         }
-        sub="Most shops in this market name no film brand at all. Here are both of ours, with the manufacturer's published numbers rather than adjectives — so you can pick on data instead of vibes."
+        sub="Most shops in this market name no film brand at all. Here are both of ours, with the manufacturer's published numbers rather than adjectives, so you can pick on data instead of vibes."
         photo="tint-gto"
         compact
       />
@@ -97,7 +97,7 @@ export default function LlumarPage() {
       <Section>
         <div className="grid gap-10 md:grid-cols-2">
           <div>
-            <h2 className="display-sm">ATC — color-stable dyed</h2>
+            <h2 className="display-sm">ATC, color-stable dyed</h2>
             <Prose className="mt-4">
               <p>
                 LLumar&apos;s dyed line. The charcoal hue is integrated through the
@@ -106,17 +106,17 @@ export default function LlumarPage() {
               </p>
               <p>
                 Good heat rejection, strong glare control, and more than 99% UV
-                blocked. It&apos;s the honest budget choice, and it looks factory.
+                blocked. It&apos;s the budget pick, and it looks factory.
               </p>
             </Prose>
           </div>
           <div>
-            <h2 className="display-sm">CTX — ceramic</h2>
+            <h2 className="display-sm">CTX, ceramic</h2>
             <Prose className="mt-4">
               <p>
                 Ceramic construction, no metal, no mirror. Eastman describes it as
                 excellent heat rejection without blocking electronic signal
-                transmission — so phones, GPS, and keyless entry behave normally.
+                transmission, so phones, GPS, and keyless entry behave normally.
               </p>
               <p>
                 The reason to pay more is the infrared column below: roughly double
@@ -126,12 +126,12 @@ export default function LlumarPage() {
           </div>
         </div>
 
-        <h3 className="display-sm mt-14">LLumar CTX — ceramic</h3>
+        <h3 className="display-sm mt-14">LLumar CTX, ceramic</h3>
         <div className="mt-5">
           <SpecTable rows={CTX_SPECS} accent />
         </div>
 
-        <h3 className="display-sm mt-12">LLumar ATC — dyed</h3>
+        <h3 className="display-sm mt-12">LLumar ATC, dyed</h3>
         <div className="mt-5">
           <SpecTable rows={ATC_SPECS} />
         </div>

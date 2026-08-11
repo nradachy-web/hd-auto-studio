@@ -1,0 +1,425 @@
+{
+ "ppf-corvette-c8-install": {
+  "alt": "Paint protection film being installed on a black Chevrolet Corvette C8 at HD Auto Studio in Whitmore Lake, Michigan",
+  "w": 2334,
+  "h": 1708,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3665
+ },
+ "ppf-corvette-c8-front": {
+  "alt": "Clear paint protection film wrapped over the front bumper and hood of a black Corvette C8",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "ppf-classic-pickup": {
+  "alt": "Paint protection film applied to the front end of a classic Dodge pickup truck",
+  "w": 3000,
+  "h": 4000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 0.75
+ },
+ "ppf-classic-pickup-rear": {
+  "alt": "Classic Dodge pickup in the HD Auto Studio shop after paint protection film installation",
+  "w": 3000,
+  "h": 4000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 0.75
+ },
+ "ppf-f150": {
+  "alt": "Ford F-150 with paint protection film on the hood and front bumper",
+  "w": 3000,
+  "h": 2250,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "shop-exterior": {
+  "alt": "HD Auto Studio shop at 10170 Industrial Drive in Whitmore Lake, Michigan",
+  "w": 960,
+  "h": 720,
+  "sizes": [
+   640
+  ],
+  "ratio": 1.3333
+ },
+ "shop-front": {
+  "alt": "Front of the HD Auto Studio building in Whitmore Lake, Michigan",
+  "w": 1260,
+  "h": 945,
+  "sizes": [
+   640,
+   1024
+  ],
+  "ratio": 1.3333
+ },
+ "tint-trans-am": {
+  "alt": "White Pontiac Trans Am with LLumar ceramic window tint installed in Whitmore Lake",
+  "w": 3328,
+  "h": 1714,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.9417
+ },
+ "tint-gto": {
+  "alt": "Red Pontiac GTO with window tint installed at HD Auto Studio",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-mustang-red": {
+  "alt": "Red Ford Mustang with dyed LLumar window tint outside the Whitmore Lake shop",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-camaro-blue": {
+  "alt": "Blue Chevrolet Camaro with ceramic window tint at HD Auto Studio",
+  "w": 789,
+  "h": 484,
+  "sizes": [
+   640
+  ],
+  "ratio": 1.6302
+ },
+ "tint-silverado-blue": {
+  "alt": "Blue Chevrolet Silverado with all windows tinted in LLumar film",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-ram-2500": {
+  "alt": "Lifted blue Ram 2500 with window tint installed in Whitmore Lake, Michigan",
+  "w": 2000,
+  "h": 1500,
+  "sizes": [
+   640,
+   1024,
+   1600
+  ],
+  "ratio": 1.3333
+ },
+ "tint-chevelle-blue": {
+  "alt": "Light blue Chevrolet Chevelle with ceramic window tint outside HD Auto Studio",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-chevelle-black": {
+  "alt": "Black classic Chevrolet with ceramic window tint at the Whitmore Lake shop",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-ram-trx": {
+  "alt": "Black Ram TRX with ceramic window tint installed",
+  "w": 3000,
+  "h": 2250,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-explorer": {
+  "alt": "Green Ford Explorer with LLumar window tint",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-durango-srt": {
+  "alt": "Dodge Durango SRT with window tint installed at HD Auto Studio",
+  "w": 3656,
+  "h": 2270,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.6106
+ },
+ "tint-durango-black": {
+  "alt": "Black Dodge Durango tinted at the Whitmore Lake shop",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-equinox": {
+  "alt": "Chevrolet SUV with front window tint parked at HD Auto Studio",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "tint-mustang-dark": {
+  "alt": "Dark Ford Mustang with ceramic window tint",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "coating-bentayga-front": {
+  "alt": "Black Bentley Bentayga after a System X ceramic coating",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "coating-bentayga-side": {
+  "alt": "Bentley Bentayga with ceramic coating and window tint in Whitmore Lake, Michigan",
+  "w": 960,
+  "h": 720,
+  "sizes": [
+   640
+  ],
+  "ratio": 1.3333
+ },
+ "coating-audi-q8": {
+  "alt": "White Audi Q8 after ceramic coating and paint correction",
+  "w": 3000,
+  "h": 2250,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "coating-lincoln-white": {
+  "alt": "White Lincoln Continental after paint correction and ceramic coating",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "coating-lincoln-front": {
+  "alt": "White Lincoln Continental front end after ceramic coating",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "coating-lincoln-shop": {
+  "alt": "White Lincoln Continental outside HD Auto Studio after detailing",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "coating-corvette-c5": {
+  "alt": "Black Chevrolet Corvette C5 convertible after paint correction and ceramic coating",
+  "w": 4000,
+  "h": 3000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "correction-yukon": {
+  "alt": "Machine polishing a GMC SUV during paint correction at HD Auto Studio",
+  "w": 3480,
+  "h": 2056,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.6926
+ },
+ "detail-interior-before": {
+  "alt": "Heavily soiled vehicle interior before an interior detail at HD Auto Studio",
+  "w": 3000,
+  "h": 4000,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 0.75
+ },
+ "headlight-before-after": {
+  "alt": "Before and after of restored headlights on a vehicle",
+  "w": 1111,
+  "h": 458,
+  "sizes": [
+   640,
+   1024
+  ],
+  "ratio": 2.4258
+ },
+ "commercial-hemlock": {
+  "alt": "Commercial window film installed on the Hemlock Insurance Group building",
+  "w": 1273,
+  "h": 955,
+  "sizes": [
+   640,
+   1024
+  ],
+  "ratio": 1.333
+ },
+ "commercial-hemlock-wide": {
+  "alt": "Commercial storefront with dual reflective window film installed",
+  "w": 1273,
+  "h": 955,
+  "sizes": [
+   640,
+   1024
+  ],
+  "ratio": 1.333
+ },
+ "commercial-office": {
+  "alt": "Office windows showing the difference between tinted and untinted glass",
+  "w": 4032,
+  "h": 3024,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 1.3333
+ },
+ "residential-home": {
+  "alt": "Residential window film installed on a home in Livingston County, Michigan",
+  "w": 2000,
+  "h": 1500,
+  "sizes": [
+   640,
+   1024,
+   1600
+  ],
+  "ratio": 1.3333
+ },
+ "residential-window": {
+  "alt": "Home window with solar control window film installed",
+  "w": 1260,
+  "h": 945,
+  "sizes": [
+   640,
+   1024
+  ],
+  "ratio": 1.3333
+ },
+ "brand-llumar": {
+  "alt": "LLumar window film logo",
+  "w": 3000,
+  "h": 550,
+  "sizes": [
+   640,
+   1024,
+   1600,
+   2200
+  ],
+  "ratio": 5.4545
+ }
+}

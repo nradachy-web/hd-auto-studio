@@ -1,5 +1,6 @@
 import { PHOTOS, type PhotoId } from "@/lib/photos";
 import { cn } from "@/lib/utils";
+import { asset } from "@/lib/asset";
 
 interface Props {
   id: PhotoId;
@@ -14,7 +15,9 @@ interface Props {
 }
 
 function srcSet(id: PhotoId, ext: "avif" | "webp") {
-  return PHOTOS[id].sizes.map((w) => `/photos/${id}-${w}.${ext} ${w}w`).join(", ");
+  return PHOTOS[id].sizes
+    .map((w) => `${asset(`/photos/${id}-${w}.${ext}`)} ${w}w`)
+    .join(", ");
 }
 
 /**
@@ -43,7 +46,7 @@ export default function Photo({
       <source type="image/avif" srcSet={srcSet(id, "avif")} sizes={sizes} />
       <source type="image/webp" srcSet={srcSet(id, "webp")} sizes={sizes} />
       <img
-        src={`/photos/${id}-${widest}.webp`}
+        src={asset(`/photos/${id}-${widest}.webp`)}
         width={meta.w}
         height={meta.h}
         alt={alt ?? meta.alt}

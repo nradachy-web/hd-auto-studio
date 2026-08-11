@@ -7,6 +7,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import StickyCallBar from "@/components/layout/StickyCallBar";
 import CtaClickTracking from "@/components/tracking/CtaClickTracking";
+import { asset, IS_PREVIEW } from "@/lib/asset";
 
 const display = Archivo({
   subsets: ["latin"],
@@ -51,8 +52,12 @@ export const metadata: Metadata = {
     description: SEO.home.description,
     images: ["/og-image.jpg"],
   },
-  robots: { index: true, follow: true },
-  icons: { icon: "/favicon.svg", apple: "/logo-mark.png" },
+  // The subpath preview must never be indexed — canonicals already point at
+  // the real domain, and an indexed preview would compete with it at launch.
+  robots: IS_PREVIEW
+    ? { index: false, follow: false, nocache: true }
+    : { index: true, follow: true },
+  icons: { icon: asset("/favicon.svg"), apple: asset("/logo-mark.png") },
 };
 
 export const viewport: Viewport = {
@@ -177,7 +182,7 @@ export default function RootLayout({
         )}
 
         {/* Modern Apex attribution rails — additive, never blocks the form */}
-        <Script src="/apex-attribution.js" strategy="afterInteractive" />
+        <Script src={asset("/apex-attribution.js")} strategy="afterInteractive" />
       </body>
     </html>
   );

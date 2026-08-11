@@ -13,6 +13,7 @@ import {
   type BodyTypeId,
 } from "@/lib/constants";
 import { cn, money } from "@/lib/utils";
+import { asset } from "@/lib/asset";
 import VehicleSelect, { EMPTY_VEHICLE, type VehiclePick } from "./VehicleSelect";
 
 const STEPS = ["Vehicle", "Services", "Contact", "Review"] as const;
@@ -465,11 +466,11 @@ export default function QuoteForm() {
                   />
                   <p className="text-xs leading-relaxed text-muted">
                     Consent is not a condition of purchase. See our{" "}
-                    <a href="/privacy-policy/" className="link-underline">
+                    <a href={asset("/privacy-policy/")} className="link-underline">
                       Privacy Policy
                     </a>{" "}
                     and{" "}
-                    <a href="/terms/" className="link-underline">
+                    <a href={asset("/terms/")} className="link-underline">
                       Terms
                     </a>
                     .

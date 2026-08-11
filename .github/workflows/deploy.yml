@@ -1,5 +1,16 @@
 name: Deploy to GitHub Pages
 
+# Two modes, both driven by repository variables so no code change is needed
+# to flip between them:
+#
+#   PREVIEW (now):  NEXT_PUBLIC_BASE_PATH = /hd-auto-studio
+#                   CUSTOM_DOMAIN         = (unset)
+#                   -> https://nradachy-web.github.io/hd-auto-studio/, noindex
+#
+#   PRODUCTION:     NEXT_PUBLIC_BASE_PATH = (unset or empty)
+#                   CUSTOM_DOMAIN         = www.hdautodetailing.com
+#                   -> served at the domain root, indexable
+
 on:
   push:
     branches: [main]
@@ -33,7 +44,12 @@ jobs:
       - name: Build static site
         run: npm run build
         env:
+          NEXT_PUBLIC_BASE_PATH: ${{ vars.NEXT_PUBLIC_BASE_PATH }}
           NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY: ${{ vars.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY }}
+
+      - name: Write CNAME (production only)
+        if: ${{ vars.CUSTOM_DOMAIN != '' }}
+        run: echo "${{ vars.CUSTOM_DOMAIN }}" > out/CNAME
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

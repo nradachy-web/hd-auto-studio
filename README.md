@@ -67,4 +67,13 @@ Justin needs to answer before certain claims can be published.
 ## Deploy
 
 Push to `main`. `.github/workflows/deploy.yml` builds and publishes `out/` to
-GitHub Pages.
+GitHub Pages. Which URL it lands on is controlled entirely by two repository
+variables — no code change is needed to switch:
+
+| Mode | `NEXT_PUBLIC_BASE_PATH` | `CUSTOM_DOMAIN` | Result |
+|---|---|---|---|
+| Preview (current) | `/hd-auto-studio` | unset | https://nradachy-web.github.io/hd-auto-studio/ — `noindex`, robots disallowed, no CNAME |
+| Production | unset | `www.hdautodetailing.com` | served at the domain root, indexable, CNAME written at build |
+
+To go live: delete the `NEXT_PUBLIC_BASE_PATH` variable, set `CUSTOM_DOMAIN`,
+point DNS at GitHub Pages, and re-run the workflow.

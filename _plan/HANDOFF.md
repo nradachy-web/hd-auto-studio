@@ -1,7 +1,14 @@
 # HD Auto Studio — build handoff
 
-Built 2026-08-11. 31 pages, static export, ready to deploy once the three
-launch gates below are cleared.
+Built 2026-08-11. 31 pages, static export.
+
+**Preview: https://nradachy-web.github.io/hd-auto-studio/**
+Repo: https://github.com/nradachy-web/hd-auto-studio
+
+The preview is `noindex` and robots-disallowed on purpose, so it can be shared
+freely without competing with the real site later. Canonical tags already point
+at www.hdautodetailing.com. Going live is two repository-variable changes plus
+DNS — see the table in README.md. The three launch gates below still apply.
 
 ---
 

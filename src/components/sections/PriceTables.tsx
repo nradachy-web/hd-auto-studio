@@ -18,16 +18,113 @@ import { RevealGroup, RevealItem } from "@/components/ui/Reveal";
    they run wide, plain, and un-gated on purpose.
    --------------------------------------------------------------- */
 
-export function TintPriceTable({ showNotes = true }: { showNotes?: boolean }) {
+/** One priced row, rendered as a card on phones. */
+function PriceRowCard({
+  title,
+  sub,
+  dyed,
+  ceramic,
+  time,
+}: {
+  title: string;
+  sub: string;
+  dyed: number;
+  ceramic: number;
+  time: string;
+}) {
   return (
-    <div>
-      <div className="-mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
-        <table className="data-table min-w-[560px]">
+    <div className="plate-flat p-4">
+      <div className="flex items-start justify-between gap-3">
+        <h4 className="font-display text-base font-bold uppercase leading-tight tracking-tight text-ink-text">
+          {title}
+        </h4>
+        <span className="mt-0.5 shrink-0 font-mono text-[0.5625rem] uppercase tracking-[0.12em] text-muted">
+          {time}
+        </span>
+      </div>
+      <p className="mt-1 text-[0.8125rem] leading-snug text-muted">{sub}</p>
+      <div className="mt-3.5 grid grid-cols-2 gap-px bg-line">
+        <div className="bg-white px-3 py-2.5">
+          <p className="font-mono text-[0.5625rem] uppercase tracking-[0.14em] text-muted">
+            Dyed · ATC
+          </p>
+          <p className="price mt-1 text-[1.375rem] leading-none">{money(dyed)}</p>
+        </div>
+        <div className="bg-paper-2 px-3 py-2.5">
+          <p className="font-mono text-[0.5625rem] uppercase tracking-[0.14em] text-red">
+            Ceramic · CTX
+          </p>
+          <p className="price mt-1 text-[1.375rem] leading-none text-red">
+            {money(ceramic)}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function TintPriceTable({ showNotes = true }: { showNotes?: boolean }) {
+  const extras = [
+    {
+      title: "Front two windows",
+      sub: "Both front door windows, dyed or ceramic",
+      dyed: TINT_ADDONS.frontTwoDyed,
+      ceramic: TINT_ADDONS.frontTwoCeramic,
+      time: "Under 1 hr",
+    },
+    {
+      title: "Full windshield",
+      sub: "Full glass, dyed or ceramic film",
+      dyed: TINT_ADDONS.windshieldDyed,
+      ceramic: TINT_ADDONS.windshieldCeramic,
+      time: "1.5-2 hrs",
+    },
+  ];
+
+  return (
+    <div className="min-w-0">
+      {/* Phones: cards. A four-column table at 393px is unreadable however
+          you scroll it, so the row becomes the card and nothing overflows. */}
+      <div className="space-y-3 md:hidden">
+        {BODY_TYPES.map((b) => (
+          <PriceRowCard
+            key={b.id}
+            title={b.label}
+            sub={b.examples}
+            dyed={b.tintDyed}
+            ceramic={b.tintCeramic}
+            time={b.tintTime}
+          />
+        ))}
+        {extras.map((e) => (
+          <PriceRowCard key={e.title} {...e} />
+        ))}
+      </div>
+
+      {/* Tablet and up: the full table, which is the better scan at width. */}
+      <div className="hidden md:block">
+        <table className="data-table w-full">
+          <colgroup>
+            <col style={{ width: "46%" }} />
+            <col style={{ width: "18%" }} />
+            <col style={{ width: "18%" }} />
+            <col style={{ width: "18%" }} />
+          </colgroup>
           <thead>
             <tr>
               <th>Vehicle</th>
-              <th className="text-right">Dyed · LLumar ATC</th>
-              <th className="text-right">Ceramic · LLumar CTX <span className="ml-1 text-red">· most chosen</span></th>
+              <th className="text-right">
+                Dyed
+                <span className="block text-[0.5625rem] tracking-[0.14em] text-muted">
+                  LLumar ATC
+                </span>
+              </th>
+              <th className="text-right">
+                Ceramic
+                <span className="block text-[0.5625rem] tracking-[0.14em] text-red">
+                  most chosen
+                </span>
+              </th>
               <th className="text-right">Shop time</th>
             </tr>
           </thead>
@@ -35,7 +132,7 @@ export function TintPriceTable({ showNotes = true }: { showNotes?: boolean }) {
             {BODY_TYPES.map((b) => (
               <tr key={b.id}>
                 <td>
-                  <span className="block font-display font-bold uppercase tracking-tight text-ink-text">
+                  <span className="block text-balance font-display font-bold uppercase tracking-tight text-ink-text">
                     {b.label}
                   </span>
                   <span className="mt-0.5 block text-[0.8125rem] text-muted">
@@ -47,36 +144,19 @@ export function TintPriceTable({ showNotes = true }: { showNotes?: boolean }) {
                 <td className="num text-right text-muted">{b.tintTime}</td>
               </tr>
             ))}
-            <tr>
-              <td>
-                <span className="block font-display font-bold uppercase tracking-tight text-ink-text">
-                  Front two windows
-                </span>
-                <span className="mt-0.5 block text-[0.8125rem] text-muted">
-                  Both front door windows, dyed or ceramic
-                </span>
-              </td>
-              <td className="num text-right">{money(TINT_ADDONS.frontTwoDyed)}</td>
-              <td className="num text-right text-red">
-                {money(TINT_ADDONS.frontTwoCeramic)}
-              </td>
-              <td className="num text-right text-muted">Under 1 hr</td>
-            </tr>
-            <tr>
-              <td>
-                <span className="block font-display font-bold uppercase tracking-tight text-ink-text">
-                  Full windshield
-                </span>
-                <span className="mt-0.5 block text-[0.8125rem] text-muted">
-                  Full glass, dyed or ceramic film
-                </span>
-              </td>
-              <td className="num text-right">{money(TINT_ADDONS.windshieldDyed)}</td>
-              <td className="num text-right text-red">
-                {money(TINT_ADDONS.windshieldCeramic)}
-              </td>
-              <td className="num text-right text-muted">1.5-2 hrs</td>
-            </tr>
+            {extras.map((e) => (
+              <tr key={e.title}>
+                <td>
+                  <span className="block text-balance font-display font-bold uppercase tracking-tight text-ink-text">
+                    {e.title}
+                  </span>
+                  <span className="mt-0.5 block text-[0.8125rem] text-muted">{e.sub}</span>
+                </td>
+                <td className="num text-right">{money(e.dyed)}</td>
+                <td className="num text-right text-red">{money(e.ceramic)}</td>
+                <td className="num text-right text-muted">{e.time}</td>
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
@@ -257,20 +337,58 @@ export function DetailTiers() {
 }
 
 export function DetailSizeTable() {
+  const rows = BODY_TYPES.filter((b) => b.id !== "pickup-2door" && b.id !== "coupe");
   return (
-    <div className="-mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
-      <table className="data-table min-w-[520px]">
-        <thead>
-          <tr>
-            <th>Vehicle size</th>
-            <th className="text-right">Interior</th>
-            <th className="text-right">Full interior &amp; exterior</th>
-            <th className="text-right">Exterior</th>
-          </tr>
-        </thead>
-        <tbody>
-          {BODY_TYPES.filter((b) => b.id !== "pickup-2door" && b.id !== "coupe").map(
-            (b) => (
+    <div className="min-w-0">
+      <div className="space-y-3 md:hidden">
+        {rows.map((b) => (
+          <div key={b.id} className="plate-flat p-4">
+            <h4 className="font-display text-base font-bold uppercase leading-tight tracking-tight text-ink-text">
+              {b.label}
+            </h4>
+            <div className="mt-3.5 grid grid-cols-3 gap-px bg-line">
+              {[
+                { l: "Interior", v: b.detailInterior, accent: false },
+                { l: "Full", v: b.detailFull, accent: true },
+                { l: "Exterior", v: b.detailExterior, accent: false },
+              ].map((c) => (
+                <div key={c.l} className={cn("px-2.5 py-2.5", c.accent ? "bg-paper-2" : "bg-white")}>
+                  <p
+                    className={cn(
+                      "font-mono text-[0.5625rem] uppercase tracking-[0.14em]",
+                      c.accent ? "text-red" : "text-muted"
+                    )}
+                  >
+                    {c.l}
+                  </p>
+                  <p className={cn("price mt-1 text-[1.25rem] leading-none", c.accent && "text-red")}>
+                    {money(c.v)}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div className="hidden md:block">
+        <table className="data-table w-full">
+          <colgroup>
+            <col style={{ width: "40%" }} />
+            <col style={{ width: "20%" }} />
+            <col style={{ width: "20%" }} />
+            <col style={{ width: "20%" }} />
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Vehicle size</th>
+              <th className="text-right">Interior</th>
+              <th className="text-right">Full interior &amp; exterior</th>
+              <th className="text-right">Exterior</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((b) => (
               <tr key={b.id}>
                 <td className="font-display font-bold uppercase tracking-tight text-ink-text">
                   {b.label}
@@ -279,10 +397,10 @@ export function DetailSizeTable() {
                 <td className="num text-right text-red">{money(b.detailFull)}</td>
                 <td className="num text-right">{money(b.detailExterior)}</td>
               </tr>
-            )
-          )}
-        </tbody>
-      </table>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

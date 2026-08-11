@@ -6,6 +6,7 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { Section, SectionHead, Prose } from "@/components/ui/Section";
 import PriceEngine from "@/components/quote/PriceEngine";
 import CTABand from "@/components/sections/CTABand";
+import FilmSpecTable from "@/components/sections/FilmSpecTable";
 import FAQ from "@/components/sections/FAQ";
 import { ATC_SPECS, CTX_SPECS, FILM_SPEC_FOOTNOTE, WARRANTIES } from "@/lib/constants";
 
@@ -35,38 +36,6 @@ const FAQ_FILM = [
   },
 ];
 
-function SpecTable({ rows, accent }: { rows: typeof CTX_SPECS; accent?: boolean }) {
-  return (
-    <div className="-mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
-      <table className="data-table min-w-[520px]">
-        <thead>
-          <tr>
-            <th>Shade</th>
-            <th className="text-right">Visible light</th>
-            <th className="text-right">Solar energy rejected</th>
-            <th className="text-right">Infrared rejected</th>
-            <th className="text-right">UV</th>
-            <th className="text-right">Glare cut</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r) => (
-            <tr key={r.shade}>
-              <td className="font-display font-bold uppercase tracking-tight text-ink-text">
-                {r.shade}
-              </td>
-              <td className="num text-right">{r.vlt}%</td>
-              <td className={`num text-right ${accent ? "text-red" : ""}`}>{r.tser}%</td>
-              <td className={`num text-right ${accent ? "text-red" : ""}`}>{r.ir}%</td>
-              <td className="num text-right">{r.uv}%</td>
-              <td className="num text-right text-muted">{r.glare}%</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
 
 export default function LlumarPage() {
   const llumar = WARRANTIES.find((w) => w.id === "llumar")!;
@@ -128,12 +97,12 @@ export default function LlumarPage() {
 
         <h3 className="display-sm mt-14">LLumar CTX, ceramic</h3>
         <div className="mt-5">
-          <SpecTable rows={CTX_SPECS} accent />
+          <FilmSpecTable rows={CTX_SPECS} accent />
         </div>
 
         <h3 className="display-sm mt-12">LLumar ATC, dyed</h3>
         <div className="mt-5">
-          <SpecTable rows={ATC_SPECS} />
+          <FilmSpecTable rows={ATC_SPECS} />
         </div>
 
         <p className="mt-6 max-w-3xl text-[0.75rem] leading-relaxed text-muted">

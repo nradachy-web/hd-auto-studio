@@ -80,6 +80,7 @@ body {
 body {
   background: var(--color-paper);
   color: var(--color-body);
+  overflow-wrap: break-word;
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.65;
@@ -388,11 +389,22 @@ img {
   font-family: var(--font-display);
   font-weight: 800;
   letter-spacing: -0.03em;
-  color: var(--color-ink-text);
   font-variant-numeric: tabular-nums;
 }
-.on-wall .price {
-  color: #fff;
+/* Colour defaults are wrapped in :where() so they carry zero specificity and
+   any text-* utility wins. Without this, .price and .num silently override
+   text-red and the ceramic column loses its accent. */
+/* These colour defaults sit in @layer components so Tailwind's utilities,
+   which live in the later @layer utilities, can override them. Unlayered CSS
+   beats any layered rule regardless of specificity, which is why text-red was
+   silently losing to .price before. */
+@layer components {
+  .price {
+    color: var(--color-ink-text);
+  }
+  .on-wall .price {
+    color: #fff;
+  }
 }
 .price-from {
   font-family: var(--font-mono);
@@ -446,10 +458,25 @@ select.field:disabled {
 }
 
 /* ---------- data table ---------- */
+/* Grid and flex children default to min-width:auto, so a wide table makes
+   its own container inflate past the viewport instead of scrolling inside
+   it. These two rules make that structurally impossible sitewide. */
+.container-site > *,
+.container-wide > *,
+.container-tight > * {
+  min-width: 0;
+}
+[class*="grid-cols"] > *,
+.section [class*="col-span"] {
+  min-width: 0;
+}
+
 .data-table {
   width: 100%;
+  max-width: 100%;
   border-collapse: collapse;
   font-size: 0.9375rem;
+  table-layout: auto;
 }
 .data-table th {
   font-family: var(--font-mono);
@@ -457,16 +484,24 @@ select.field:disabled {
   font-weight: 500;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--color-muted);
-  text-align: left;
   padding: 0.6rem 0.75rem;
   border-bottom: 2px solid var(--color-ink-text);
-  white-space: nowrap;
+  line-height: 1.35;
+}
+@layer components {
+  .data-table th {
+    color: var(--color-muted);
+    text-align: left;
+  }
 }
 .data-table td {
   padding: 0.85rem 0.75rem;
   border-bottom: 1px solid var(--color-line);
-  color: var(--color-body);
+}
+@layer components {
+  .data-table td {
+    color: var(--color-body);
+  }
 }
 .data-table tbody tr:hover {
   background: var(--color-paper-2);
@@ -474,9 +509,13 @@ select.field:disabled {
 .data-table .num {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  color: var(--color-ink-text);
   font-weight: 500;
   white-space: nowrap;
+}
+@layer components {
+  .data-table .num {
+    color: var(--color-ink-text);
+  }
 }
 
 /* ---------- misc ---------- */
@@ -562,6 +601,7 @@ select.field:disabled {
 .no-bar {
   scrollbar-width: none;
   -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
 }
 .no-bar::-webkit-scrollbar {
   display: none;

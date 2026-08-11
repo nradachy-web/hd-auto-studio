@@ -65,8 +65,8 @@ export default function ContactPage() {
                 className="plate flex items-center gap-4 p-5 transition-colors hover:border-red"
               >
                 <Mail className="h-5 w-5 shrink-0 text-red" aria-hidden />
-                <span>
-                  <span className="block font-display text-lg font-bold uppercase tracking-tight text-ink-text">
+                <span className="min-w-0">
+                  <span className="block break-all font-display text-base font-bold uppercase leading-tight tracking-tight text-ink-text sm:text-lg">
                     {BRAND.email}
                   </span>
                   <span className="font-mono text-[0.625rem] uppercase tracking-[0.14em] text-muted">

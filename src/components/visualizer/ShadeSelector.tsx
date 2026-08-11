@@ -79,9 +79,6 @@ export default function ShadeSelector({
                     {shade.vlt}% of visible light through
                   </p>
                 </div>
-                <p className="absolute bottom-3 right-4 font-mono text-[0.5625rem] uppercase tracking-[0.16em] text-white/50">
-                  On-screen preview. Shade cards in the shop.
-                </p>
               </div>
 
               {/* slider rail */}
@@ -96,7 +93,15 @@ export default function ShadeSelector({
                   aria-label="Tint shade"
                   className="shade-range w-full"
                 />
-                <div className="mt-2 flex justify-between">
+                <p
+                  className={cn(
+                    "mt-1 font-mono text-[0.5625rem] uppercase tracking-[0.16em]",
+                    dark ? "text-dim" : "text-muted"
+                  )}
+                >
+                  On-screen preview. Shade cards in the shop.
+                </p>
+                <div className="mt-2.5 flex justify-between">
                   {specs.map((s, i) => (
                     <button
                       key={s.shade}

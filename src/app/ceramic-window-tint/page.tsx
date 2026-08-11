@@ -10,6 +10,7 @@ import ReviewWall from "@/components/sections/ReviewWall";
 import FAQ from "@/components/sections/FAQ";
 import CTABand from "@/components/sections/CTABand";
 import ServiceSchema from "@/components/seo/ServiceSchema";
+import FilmSpecTable from "@/components/sections/FilmSpecTable";
 import ShadeSelector from "@/components/visualizer/ShadeSelector";
 import Gallery from "@/components/sections/Gallery";
 import { WORK } from "@/lib/work";
@@ -52,38 +53,6 @@ const FAQ_CERAMIC = [
   },
 ];
 
-function SpecTable({ rows, accent }: { rows: typeof CTX_SPECS; accent?: boolean }) {
-  return (
-    <div className="-mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
-      <table className="data-table min-w-[520px]">
-        <thead>
-          <tr>
-            <th>Shade</th>
-            <th className="text-right">Visible light</th>
-            <th className="text-right">Solar energy rejected</th>
-            <th className="text-right">Infrared rejected</th>
-            <th className="text-right">UV</th>
-            <th className="text-right">Glare cut</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r) => (
-            <tr key={r.shade}>
-              <td className="font-display font-bold uppercase tracking-tight text-ink-text">
-                {r.shade}
-              </td>
-              <td className="num text-right">{r.vlt}%</td>
-              <td className={`num text-right ${accent ? "text-red" : ""}`}>{r.tser}%</td>
-              <td className={`num text-right ${accent ? "text-red" : ""}`}>{r.ir}%</td>
-              <td className="num text-right">{r.uv}%</td>
-              <td className="num text-right text-muted">{r.glare}%</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
 
 export default function CeramicWindowTintPage() {
   return (
@@ -165,7 +134,7 @@ export default function CeramicWindowTintPage() {
           intro="Published performance data from Eastman, the manufacturer, rather than our own adjectives. Pick the visible light level you want and read across."
         />
         <div className="mt-10">
-          <SpecTable rows={CTX_SPECS} accent />
+          <FilmSpecTable rows={CTX_SPECS} accent />
         </div>
 
         <h3 className="display-sm mt-14">And the dyed film, for comparison</h3>
@@ -174,7 +143,7 @@ export default function CeramicWindowTintPage() {
           entire argument for ceramic in one row.
         </p>
         <div className="mt-6">
-          <SpecTable rows={ATC_SPECS} />
+          <FilmSpecTable rows={ATC_SPECS} />
         </div>
 
         <p className="mt-6 max-w-3xl text-[0.75rem] leading-relaxed text-muted">

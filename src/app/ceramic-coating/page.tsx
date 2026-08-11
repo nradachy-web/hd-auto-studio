@@ -15,7 +15,7 @@ import Photo from "@/components/ui/Photo";
 import { COATING_NOTES, SEO, WARRANTIES, reviewsFor } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "System X Ceramic Coating | Whitmore Lake, MI | HD Auto Studio",
+  title: "System X Ceramic Coating in Whitmore Lake, MI",
   description: SEO.coating.description,
   alternates: { canonical: "/ceramic-coating/" },
 };

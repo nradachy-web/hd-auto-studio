@@ -9,7 +9,7 @@ import Photo from "@/components/ui/Photo";
 import { BRAND, SEO, WHAT_TO_EXPECT, reviewsFor } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "About HD Auto Studio (formerly HD Automotive Detailing) | Whitmore Lake MI",
+  title: "About the Shop — Formerly HD Automotive Detailing | Whitmore Lake MI",
   description: SEO.about.description,
   alternates: { canonical: "/about/" },
 };

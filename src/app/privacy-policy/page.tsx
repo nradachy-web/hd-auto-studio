@@ -3,7 +3,7 @@ import LegalPage from "@/components/sections/LegalPage";
 import { BRAND } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | HD Auto Studio",
+  title: "Privacy Policy",
   description:
     "How HD Auto Studio collects, uses, and protects the information you send through this website, including SMS consent and mobile information handling.",
   alternates: { canonical: "/privacy-policy/" },

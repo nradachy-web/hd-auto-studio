@@ -36,9 +36,10 @@ export default function WarrantiesPage() {
 
       <Section>
         <SectionHead
+          align="split"
           eyebrow="Why this page exists"
-          title="Nobody else in this market publishes their terms."
-          intro="Which is convenient, because the terms are where the interesting details live. We'd rather you know them before you spend the money than discover them in year three."
+          title="Nobody else around here publishes their terms."
+          intro="Which is convenient, because the terms are where the interesting details live — the annual inspection fee, what transfers and what doesn't, and which defects are actually named. We'd rather you know all of it before you spend the money than discover it in year three."
         />
       </Section>
 

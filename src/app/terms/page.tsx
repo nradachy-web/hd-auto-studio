@@ -3,7 +3,7 @@ import LegalPage from "@/components/sections/LegalPage";
 import { BRAND } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | HD Auto Studio",
+  title: "Terms & Conditions",
   description:
     "Terms of use for the HD Auto Studio website, including pricing, quotes, appointments, warranty administration, and text messaging terms.",
   alternates: { canonical: "/terms/" },

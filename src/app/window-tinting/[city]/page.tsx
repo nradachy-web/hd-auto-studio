@@ -34,10 +34,11 @@ export async function generateMetadata({
   // title guidance warns about, and what makes a city layer look thin.
   const title =
     c.slug === "whitmore-lake"
-      ? "Window Tinting in Whitmore Lake, MI — Our Home Shop | HD Auto Studio"
-      : `Window Tinting for ${c.name}, MI — ${c.minutes} Minutes via ${
-          c.route.split(",")[0]
-        } | HD Auto Studio`;
+      ? "Window Tinting in Whitmore Lake, MI — Our Home Shop"
+      : `Window Tinting for ${c.name}, MI — ${c.minutes} Minutes via ${c.route
+          .split(" ")
+          .slice(0, 2)
+          .join(" ")}`;
 
   return {
     title,

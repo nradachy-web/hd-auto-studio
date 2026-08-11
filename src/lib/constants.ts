@@ -1332,7 +1332,7 @@ export const SEO = {
       "Answers about window tint, ceramic coatings, paint protection film, and detailing at HD Auto Studio in Whitmore Lake, MI — timing, pricing, warranties, drop-off, and aftercare.",
   },
   quote: {
-    title: "Get a Quote | HD Auto Studio, Whitmore Lake MI",
+    title: "Get a Quote — Tint, PPF, Coating & Detailing Pricing",
     description:
       "Build a quote for window tint, PPF, ceramic coating, correction, or detailing. Most tint jobs price instantly from our published rates.",
   },

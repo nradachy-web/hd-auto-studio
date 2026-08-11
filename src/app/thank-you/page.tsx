@@ -7,7 +7,7 @@ import Photo from "@/components/ui/Photo";
 import { BRAND } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Request received | HD Auto Studio",
+  title: "Request received",
   description: "Your quote request is in. Justin will be in touch shortly.",
   robots: { index: false, follow: false },
 };

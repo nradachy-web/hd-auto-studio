@@ -6,7 +6,7 @@ import CTABand from "@/components/sections/CTABand";
 import { FAQ_GENERAL, FAQ_TINT, SEO } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions | HD Auto Studio, Whitmore Lake MI",
+  title: "Frequently Asked Questions — Tint, PPF, Coatings & Detailing",
   description: SEO.faq.description,
   alternates: { canonical: "/faq/" },
 };

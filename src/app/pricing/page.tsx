@@ -80,12 +80,14 @@ export default function PricingPage() {
               ))}
               <li className="flex gap-3 text-[0.875rem] leading-relaxed text-muted">
                 <span className="mt-2 h-px w-3 shrink-0 bg-red" aria-hidden />
-                Michigan permits film on the front side windows and windshield only
-                along the top edge. Read{" "}
-                <Link href="/michigan-window-tint-law/" className="link-underline">
-                  the law
-                </Link>{" "}
-                before choosing a front-window package.
+                <span>
+                  Michigan permits film on the front side windows and windshield only
+                  along the top edge. Read{" "}
+                  <Link href="/michigan-window-tint-law/" className="link-underline">
+                    the law
+                  </Link>{" "}
+                  before choosing a front-window package.
+                </span>
               </li>
             </ul>
           </div>
